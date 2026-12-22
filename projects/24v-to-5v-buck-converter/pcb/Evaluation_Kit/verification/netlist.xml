@@ -1,0 +1,1720 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/bhawaniprasadacharya/Desktop/Power_Module_Eval_Kit/Power_Module_Eval_Kit.kicad_sch</source>
+    <date>2026-10-08T19:45:57</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>LM70880-Q1 power evaluation kit</title>
+        <company>Bhawani Prasad Acharya</company>
+        <rev>EVK-A</rev>
+        <date>2026-10-08</date>
+        <source>Power_Module_Eval_Kit.kicad_sch</source>
+        <comment number="1" value="Bench prototype - hardware validation pending"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C101">
+      <value>47u / 100V</value>
+      <footprint>CANHat_RevC:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fb806fc-21b7-493e-b292-982f2db7f3f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C102">
+      <value>47u / 100V</value>
+      <footprint>CANHat_RevC:CP_Radial_D10.0mm_P5.00mm</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:CP_Radial_D10.0mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>16fb9a5e-05cd-4afb-9f40-59644e045972</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C103">
+      <value>10u / 100V</value>
+      <footprint>CANHat_RevC:C_2220_5750Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_2220_5750Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d235c28b-03f2-40b3-82df-7f1b22f90ab1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C104">
+      <value>10u / 100V</value>
+      <footprint>CANHat_RevC:C_2220_5750Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_2220_5750Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4e2854c-983e-4368-be4d-0260ab31bada</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C105">
+      <value>100n / 100V</value>
+      <footprint>CANHat_RevC:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b377803e-1590-4cd1-897e-5c71374e00d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C106">
+      <value>4.7u / 16V</value>
+      <footprint>CANHat_RevC:C_0805_2012Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f2a877c-4713-4d6b-a2af-c76760c197da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C107">
+      <value>100n / 16V</value>
+      <footprint>CANHat_RevC:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7776a37-4b25-45b9-84d0-67a5b996b3a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C108">
+      <value>47n / 25V</value>
+      <footprint>CANHat_RevC:C_0603_1608Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea6d54e2-99fa-4fcc-91ae-f48fbd61d8b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C109">
+      <value>47u / 10V</value>
+      <footprint>CANHat_RevC:C_1210_3225Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>135533b1-86f0-4f86-8171-0c46a708be70</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C110">
+      <value>100n / 10V</value>
+      <footprint>CANHat_RevC:C_1210_3225Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ae19fc4-e492-4f33-a81a-91135e0e5f76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C111">
+      <value>4.7u / 10V</value>
+      <footprint>CANHat_RevC:C_1210_3225Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0ef8252-32a5-4d7f-bcc2-19bd2b641137</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C112">
+      <value>47u / 10V</value>
+      <footprint>CANHat_RevC:C_1210_3225Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59a17f73-0a9a-4b73-be19-bfa010e94e3f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C113">
+      <value>47u / 10V</value>
+      <footprint>CANHat_RevC:C_1210_3225Metric</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8228de2-a328-4187-9c25-e3b7b6be5d5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="CR101">
+      <value>SM8S33CA-Q</value>
+      <footprint>CANHat_RevC:Bourns_SM8S_DO218AB</footprint>
+      <datasheet>https://www.bourns.com/docs/product-datasheets/sm8s-q.pdf</datasheet>
+      <description>Bourns DO-218AB. Provisional until pulse duration, source impedance and temperature specified.</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:Bourns_SM8S_DO218AB</field>
+        <field name="Datasheet">https://www.bourns.com/docs/product-datasheets/sm8s-q.pdf</field>
+        <field name="Description">Bourns DO-218AB. Provisional until pulse duration, source impedance and temperature specified.</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="TVS_BIDIR" description=""/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ce5878a-ad57-4413-a337-4cc3473c2e45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D101">
+      <value>12V Zener</value>
+      <footprint>CANHat_RevC:D_SOD-123</footprint>
+      <description>Zener diode</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="D_Zener" description="Zener diode"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f71ceafb-2d98-4943-bf8d-a819ca7dfc31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D102">
+      <value>VS-6ESU06HM3</value>
+      <footprint>CANHat_RevC:VS_6ESU06HM3_TO277A</footprint>
+      <datasheet>https://www.vishay.com/docs/94987/vs-6esu06hm3.pdf</datasheet>
+      <fields>
+        <field name="Footprint">CANHat_RevC:VS_6ESU06HM3_TO277A</field>
+        <field name="Datasheet">https://www.vishay.com/docs/94987/vs-6esu06hm3.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="D" description="Diode"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7737b7fb-7073-59df-b6f9-666d9e1a5f58</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F101">
+      <value>T2A / 125VDC</value>
+      <footprint>CANHat_RevC:Fuse_Littelfuse-NANO2-451_453</footprint>
+      <description>Fuse</description>
+      <fields>
+        <field name="MPN">0454002.MR</field>
+        <field name="Footprint">CANHat_RevC:Fuse_Littelfuse-NANO2-451_453</field>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="Fuse" description="Fuse"/>
+      <property name="MPN" value="0454002.MR"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60e95fa3-995a-4fa6-bc05-2b459edb7b19</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>24V INPUT</value>
+      <footprint>CANHat_RevC:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CANHat_RevC" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c9600409-4cbd-5f8d-b22a-95fb332893ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J102">
+      <value>5.1V OUTPUT</value>
+      <footprint>CANHat_RevC:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CANHat_RevC" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97b5b420-a0f9-5ad1-8c04-d05d89d708a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L101">
+      <value>1uH</value>
+      <footprint>CANHat_RevC:L_Coilcraft_XAL7070-XXX</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="MPN">XAL7070-222MEC</field>
+        <field name="Footprint">CANHat_RevC:L_Coilcraft_XAL7070-XXX</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="L" description="Inductor"/>
+      <property name="MPN" value="XAL7070-222MEC"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74c5c3b1-1703-4216-9c9f-363958c747ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L102">
+      <value>3.3uH</value>
+      <footprint>CANHat_RevC:L_Coilcraft_XAL7070-XXX</footprint>
+      <description>Inductor</description>
+      <fields>
+        <field name="MPN">XAL7070-332MEC</field>
+        <field name="Footprint">CANHat_RevC:L_Coilcraft_XAL7070-XXX</field>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="L" description="Inductor"/>
+      <property name="MPN" value="XAL7070-332MEC"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="inductor choke coil reactor magnetic"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf15200c-5107-4fa4-bfbc-5d09f951f07e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="NT101">
+      <value>AGND-GND tie</value>
+      <footprint>CANHat_RevC:NetTie-2_SMD_Pad0.5mm</footprint>
+      <fields>
+        <field name="Footprint">CANHat_RevC:NetTie-2_SMD_Pad0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CANHat_RevC" part="NetTie_2" description="Net tie, 2 pins"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="net tie short"/>
+      <property name="ki_fp_filters" value="Net*Tie*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c38ecf3b-27a9-58b2-b7a5-69cd8fc5257f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q101">
+      <value>SQJ479EP-T1_GE3</value>
+      <footprint>CANHat_RevC:SQJ479EP</footprint>
+      <fields>
+        <field name="MF">Vishay Siliconix</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">1.267mm</field>
+        <field name="Package">SO-8L SINGLE-5 Vishay</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="PARTREV">B</field>
+        <field name="MP">SQJ479EP-T1_GE3</field>
+        <field name="Description_1">P-Channel 80 V 32A (Tc) 68W (Tc) Surface Mount PowerPAK® SO-8</field>
+        <field name="MANUFACTURER">Vishay Siliconix</field>
+        <field name="Footprint">CANHat_RevC:SQJ479EP</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CANHat_RevC" part="SQJ479EP-T1_GE3" description=""/>
+      <property name="MF" value="Vishay Siliconix"/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value="1.267mm"/>
+      <property name="Package" value="SO-8L SINGLE-5 Vishay"/>
+      <property name="STANDARD" value="Manufacturer Recommendations"/>
+      <property name="PARTREV" value="B"/>
+      <property name="MP" value="SQJ479EP-T1_GE3"/>
+      <property name="Description_1" value="P-Channel 80 V 32A (Tc) 68W (Tc) Surface Mount PowerPAK® SO-8"/>
+      <property name="MANUFACTURER" value="Vishay Siliconix"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69e63522-6dc6-4f10-a359-d16eb655e859</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="4"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="D"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>10k / 0.5W</value>
+      <footprint>CANHat_RevC:R_1206_3216Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7dc3b687-e4f6-4fd8-ba5e-a13e4949a906</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>100k</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1342aa04-e97b-4a20-91e8-b17983537e25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>0 / 1W</value>
+      <footprint>CANHat_RevC:R_2512_6332Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e626534-6e28-4144-a34f-6a786ca4556f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R104">
+      <value>0</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7415d956-de8c-4468-8d88-6b5469c8c312</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R105">
+      <value>0</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f45690a-c318-4a90-8e04-c62602a8b281</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R106">
+      <value>100k</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42861e6f-4f41-4ae9-927f-9e4a3a01fa49</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R107">
+      <value>29.4k / 1%</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4ac6c3c-0652-478c-b87c-db0acbfb9e7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R108">
+      <value>54.9k / 1%</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28f3dc31-4b93-4e45-bbbc-28cfb4d7981f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R109">
+      <value>0</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a23a9c0-f583-4a18-abad-85e090fcfd49</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R110">
+      <value>1</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ffb8367-256a-41bd-8837-b0a71d132ede</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R111">
+      <value>5m / 1W / 1%</value>
+      <footprint>CANHat_RevC:R_2512_6332Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b66bdd6f-a075-4f77-bb2f-de1465616910</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R112">
+      <value>54.9k / 0.1%</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb104b93-d47b-4729-b818-6ae93e74e1d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R113">
+      <value>10.2k / 0.1%</value>
+      <footprint>CANHat_RevC:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f6f30bd-bb93-40c7-9bcb-a409758ea6ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R115">
+      <value>0R / FIT MOSFET ONLY</value>
+      <footprint>CANHat_RevC:R_2512_6332Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a2873ca-ed78-524c-a646-203ee8a3b43e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R116">
+      <value>0R / FIT DIODE ONLY</value>
+      <footprint>CANHat_RevC:R_2512_6332Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="CANHat_RevC" part="R" description="Resistor"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ef266ccc-dfa3-5e3c-bd10-c5b228fba156</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>~</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8713e5f-c008-41ea-af24-04616fcd0110</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>~</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9a330b4-dd44-4f96-9fd9-0dafce3b718a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>~</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97bdee95-983d-4343-a30c-230d53092a35</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>GND</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e865616e-03e0-5b97-a710-15b5089f12fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>GND</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e629ac90-bd17-5cf7-918c-3bf2f61ddc31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>EN_UVLO</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d85d9611-f4aa-521d-80a5-73a686288dff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>SW</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8db5c830-a007-59e5-8ca1-1ce980f3955d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>VCC</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>82a013b1-82d3-532f-a70f-26304cb712a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>VDDA</value>
+      <footprint>CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Footprint">CANHat_RevC:TestPoint_Loop_D2.50mm_Drill1.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b625619-e070-53e4-b9d1-d702ef3cb001</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U101">
+      <value>LM70880QRRXRQ1</value>
+      <footprint>CANHat_RevC:LM70880_RRX0029B</footprint>
+      <datasheet>https://www.ti.com/lit/gpn/lm70880-q1</datasheet>
+      <fields>
+        <field name="Footprint">CANHat_RevC:LM70880_RRX0029B</field>
+        <field name="Datasheet">https://www.ti.com/lit/gpn/lm70880-q1</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CANHat_RevC" part="LM70880QRRXRQ1" description=""/>
+      <property name="Sheetname" value="Power_Module_Eval_Kit"/>
+      <property name="Sheetfile" value="Power_Module_Eval_Kit.kicad_sch"/>
+      <property name="ki_keywords" value="LM70880QRRXRQ1"/>
+      <property name="ki_fp_filters" value="RRX0029B-MFG"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6dac5c25-1d92-4ba6-8928-681d4eee80b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="19"/>
+            <pin num="9"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="15"/>
+            <pin num="13"/>
+            <pin num="18"/>
+            <pin num="16"/>
+            <pin num="14"/>
+            <pin num="4"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="5"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="6"/>
+            <pin num="10"/>
+            <pin num="17"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="30"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="CANHat_RevC" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="D_Zener">
+      <description>Zener diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Zener</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Zener diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="Fuse">
+      <description>Fuse</description>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Fuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="L">
+      <description>Inductor</description>
+      <footprints>
+        <fp>Choke_*</fp>
+        <fp>*Coil*</fp>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Inductor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="LM70880QRRXRQ1">
+      <docs>https://www.ti.com/lit/gpn/lm70880-q1</docs>
+      <footprints>
+        <fp>RRX0029B-MFG</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM70880QRRXRQ1</field>
+        <field name="Footprint">RRX0029B-MFG</field>
+        <field name="Datasheet">https://www.ti.com/lit/gpn/lm70880-q1</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN4" type="power_in"/>
+        <pin num="2" name="VIN5" type="power_in"/>
+        <pin num="3" name="VIN6" type="power_in"/>
+        <pin num="4" name="CBOOT" type="passive"/>
+        <pin num="5" name="SW4" type="passive"/>
+        <pin num="6" name="BIAS" type="power_in"/>
+        <pin num="7" name="PG_SYNCOUT" type="open_collector"/>
+        <pin num="8" name="PFM_SYNCIN" type="input"/>
+        <pin num="9" name="EN_UVLO" type="input"/>
+        <pin num="10" name="NC" type="no_connect"/>
+        <pin num="11" name="ISNS+" type="input"/>
+        <pin num="12" name="VOUT" type="input"/>
+        <pin num="13" name="CONFIG" type="input"/>
+        <pin num="14" name="RT" type="input"/>
+        <pin num="15" name="EXTCOMP" type="output"/>
+        <pin num="16" name="FB" type="input"/>
+        <pin num="17" name="AGND" type="power_in"/>
+        <pin num="18" name="VDDA" type="power_out"/>
+        <pin num="19" name="VCC" type="power_out"/>
+        <pin num="20" name="SW1" type="power_out"/>
+        <pin num="21" name="SW2" type="passive"/>
+        <pin num="22" name="SW3" type="passive"/>
+        <pin num="23" name="PGND1" type="power_in"/>
+        <pin num="24" name="PGND2" type="power_in"/>
+        <pin num="25" name="PGND3" type="power_in"/>
+        <pin num="26" name="PGND4" type="power_in"/>
+        <pin num="27" name="VIN1" type="power_in"/>
+        <pin num="28" name="VIN2" type="power_in"/>
+        <pin num="29" name="VIN3" type="power_in"/>
+        <pin num="30" name="PGND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="NetTie_2">
+      <description>Net tie, 2 pins</description>
+      <footprints>
+        <fp>Net*Tie*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">NT</field>
+        <field name="Value">NetTie_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Net tie, 2 pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="SQJ479EP-T1_GE3">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">SQJ479EP-T1_GE3</field>
+        <field name="Footprint">SQJ479EP-T1_GE3:TRANS_SQJ479EP-T1_GE3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MF">Vishay Siliconix</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">1.267mm</field>
+        <field name="Package">SO-8L SINGLE-5 Vishay</field>
+        <field name="Price">None</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/SQJ479EP-T1_GE3/Vishay/view-part/?ref=eda</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="PARTREV">B</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/SQJ479EP-T1_GE3/Vishay/view-part/?ref=snap</field>
+        <field name="MP">SQJ479EP-T1_GE3</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=829195&amp;manufacturer=Vishay Siliconix&amp;part_name=SQJ479EP-T1_GE3&amp;search_term=None</field>
+        <field name="Description_1">P-Channel 80 V 32A (Tc) 68W (Tc) Surface Mount PowerPAK® SO-8</field>
+        <field name="Availability">In Stock</field>
+        <field name="MANUFACTURER">Vishay Siliconix</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="D" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="CANHat_RevC" part="TVS_BIDIR">
+      <fields>
+        <field name="Reference"/>
+        <field name="Value"/>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D">
+      <description>Diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Diode</field>
+        <field name="Sim.Device">D</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="CANHat_RevC">
+      <uri>${KIPRJMOD}/libraries/CANHat_RevC.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+5V_SYS" class="Default">
+      <node ref="C109" pin="1" pintype="passive"/>
+      <node ref="C110" pin="1" pintype="passive"/>
+      <node ref="C111" pin="1" pintype="passive"/>
+      <node ref="C112" pin="1" pintype="passive"/>
+      <node ref="C113" pin="1" pintype="passive"/>
+      <node ref="J102" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="R111" pin="2" pintype="passive"/>
+      <node ref="R112" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="12" pinfunction="VOUT_12" pintype="input"/>
+    </net>
+    <net code="2" name="/EN_UVLO" class="Default">
+      <node ref="R104" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="9" pinfunction="EN_UVLO_9" pintype="input"/>
+    </net>
+    <net code="3" name="/MOSFET_OUT" class="Default">
+      <node ref="D101" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="Q101" pin="1" pintype="passive"/>
+      <node ref="Q101" pin="2" pintype="passive"/>
+      <node ref="Q101" pin="3" pintype="passive"/>
+      <node ref="R102" pin="2" pintype="passive"/>
+      <node ref="R115" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/SW" class="Default">
+      <node ref="C108" pin="2" pintype="passive"/>
+      <node ref="L102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="20" pinfunction="SW1_20" pintype="power_out"/>
+      <node ref="U101" pin="21" pinfunction="SW2_21" pintype="passive"/>
+      <node ref="U101" pin="22" pinfunction="SW3_22" pintype="passive"/>
+      <node ref="U101" pin="5" pinfunction="SW4_5" pintype="passive"/>
+    </net>
+    <net code="5" name="/VCC" class="Default">
+      <node ref="C106" pin="1" pintype="passive"/>
+      <node ref="TP8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="19" pinfunction="VCC_19" pintype="power_out"/>
+    </net>
+    <net code="6" name="/VDDA" class="Default">
+      <node ref="C107" pin="1" pintype="passive"/>
+      <node ref="R106" pin="1" pintype="passive"/>
+      <node ref="TP9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="18" pinfunction="VDDA_18" pintype="power_out"/>
+    </net>
+    <net code="7" name="/VIN" class="Default">
+      <node ref="F101" pin="1" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="8" name="/VIN_FUSED" class="Default">
+      <node ref="CR101" pin="1" pintype="passive"/>
+      <node ref="D102" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="F101" pin="2" pintype="passive"/>
+      <node ref="Q101" pin="D" pintype="passive"/>
+    </net>
+    <net code="9" name="/VIN_PROTECTED" class="Default">
+      <node ref="C101" pin="1" pintype="passive"/>
+      <node ref="L101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R115" pin="2" pintype="passive"/>
+      <node ref="R116" pin="2" pintype="passive"/>
+    </net>
+    <net code="10" name="AGND" class="Default">
+      <node ref="C107" pin="2" pintype="passive"/>
+      <node ref="NT101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R105" pin="1" pintype="passive"/>
+      <node ref="R107" pin="1" pintype="passive"/>
+      <node ref="R108" pin="1" pintype="passive"/>
+      <node ref="R109" pin="2" pintype="passive"/>
+      <node ref="R113" pin="1" pintype="passive"/>
+      <node ref="U101" pin="17" pinfunction="AGND_17" pintype="power_in"/>
+    </net>
+    <net code="11" name="GND" class="Default">
+      <node ref="C101" pin="2" pintype="passive"/>
+      <node ref="C102" pin="2" pintype="passive"/>
+      <node ref="C103" pin="2" pintype="passive"/>
+      <node ref="C104" pin="2" pintype="passive"/>
+      <node ref="C105" pin="2" pintype="passive"/>
+      <node ref="C106" pin="2" pintype="passive"/>
+      <node ref="C109" pin="2" pintype="passive"/>
+      <node ref="C110" pin="2" pintype="passive"/>
+      <node ref="C111" pin="2" pintype="passive"/>
+      <node ref="C112" pin="2" pintype="passive"/>
+      <node ref="C113" pin="2" pintype="passive"/>
+      <node ref="CR101" pin="2" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="J102" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
+      <node ref="NT101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R101" pin="2" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="23" pinfunction="PGND1_23" pintype="power_in"/>
+      <node ref="U101" pin="24" pinfunction="PGND2_24" pintype="power_in"/>
+      <node ref="U101" pin="25" pinfunction="PGND3_25" pintype="power_in"/>
+      <node ref="U101" pin="26" pinfunction="PGND4_26" pintype="power_in"/>
+      <node ref="U101" pin="30" pinfunction="PGND_30" pintype="power_in"/>
+    </net>
+    <net code="12" name="Net-(C102-Pad1)" class="Default">
+      <node ref="C102" pin="1" pintype="passive"/>
+      <node ref="R103" pin="1" pintype="passive"/>
+    </net>
+    <net code="13" name="Net-(C108-Pad1)" class="Default">
+      <node ref="C108" pin="1" pintype="passive"/>
+      <node ref="R110" pin="2" pintype="passive"/>
+    </net>
+    <net code="14" name="Net-(D101-A)" class="Default">
+      <node ref="D101" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="Q101" pin="4" pintype="passive"/>
+      <node ref="R101" pin="1" pintype="passive"/>
+      <node ref="R102" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="Net-(D102-K)" class="Default">
+      <node ref="D102" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R116" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="Net-(U101-BIAS)" class="Default">
+      <node ref="R109" pin="1" pintype="passive"/>
+      <node ref="U101" pin="6" pinfunction="BIAS_6" pintype="power_in"/>
+    </net>
+    <net code="17" name="Net-(U101-CBOOT)" class="Default">
+      <node ref="R110" pin="1" pintype="passive"/>
+      <node ref="U101" pin="4" pinfunction="CBOOT_4" pintype="passive"/>
+    </net>
+    <net code="18" name="Net-(U101-CONFIG)" class="Default">
+      <node ref="R107" pin="2" pintype="passive"/>
+      <node ref="U101" pin="13" pinfunction="CONFIG_13" pintype="input"/>
+    </net>
+    <net code="19" name="Net-(U101-EXTCOMP)" class="Default">
+      <node ref="R106" pin="2" pintype="passive"/>
+      <node ref="U101" pin="15" pinfunction="EXTCOMP_15" pintype="output"/>
+    </net>
+    <net code="20" name="Net-(U101-FB)" class="Default">
+      <node ref="R112" pin="1" pintype="passive"/>
+      <node ref="R113" pin="2" pintype="passive"/>
+      <node ref="U101" pin="16" pinfunction="FB_16" pintype="input"/>
+    </net>
+    <net code="21" name="Net-(U101-ISNS+)" class="Default">
+      <node ref="L102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R111" pin="1" pintype="passive"/>
+      <node ref="U101" pin="11" pinfunction="ISNS+_11" pintype="input"/>
+    </net>
+    <net code="22" name="Net-(U101-PFM_SYNCIN)" class="Default">
+      <node ref="R105" pin="2" pintype="passive"/>
+      <node ref="U101" pin="8" pinfunction="PFM_SYNCIN_8" pintype="input"/>
+    </net>
+    <net code="23" name="Net-(U101-RT)" class="Default">
+      <node ref="R108" pin="2" pintype="passive"/>
+      <node ref="U101" pin="14" pinfunction="RT_14" pintype="input"/>
+    </net>
+    <net code="24" name="Net-(U101-VIN1)" class="Default">
+      <node ref="C103" pin="1" pintype="passive"/>
+      <node ref="C104" pin="1" pintype="passive"/>
+      <node ref="C105" pin="1" pintype="passive"/>
+      <node ref="L101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R103" pin="2" pintype="passive"/>
+      <node ref="R104" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U101" pin="1" pinfunction="VIN4_1" pintype="power_in"/>
+      <node ref="U101" pin="2" pinfunction="VIN5_2" pintype="power_in"/>
+      <node ref="U101" pin="27" pinfunction="VIN1_27" pintype="power_in"/>
+      <node ref="U101" pin="28" pinfunction="VIN2_28" pintype="power_in"/>
+      <node ref="U101" pin="29" pinfunction="VIN3_29" pintype="power_in"/>
+      <node ref="U101" pin="3" pinfunction="VIN6_3" pintype="power_in"/>
+    </net>
+    <net code="25" name="unconnected-(U101-NC-Pad10)" class="Default">
+      <node ref="U101" pin="10" pinfunction="NC_10" pintype="no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(U101-PG_SYNCOUT-Pad7)" class="Default">
+      <node ref="U101" pin="7" pinfunction="PG_SYNCOUT_7" pintype="open_collector+no_connect"/>
+    </net>
+  </nets>
+</export>

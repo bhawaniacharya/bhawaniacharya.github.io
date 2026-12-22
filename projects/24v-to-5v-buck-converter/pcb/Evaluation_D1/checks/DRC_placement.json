@@ -1,0 +1,2617 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-08T20:39:44",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C101",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 47.5
+                    },
+                    "uuid": "87b1b771-266e-4f1f-b9e4-f037a9098b2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C102",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 47.5
+                    },
+                    "uuid": "79113197-8143-4668-9e8f-d75aebe21d9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C103",
+                    "pos": {
+                        "x": 43.8,
+                        "y": 20.5
+                    },
+                    "uuid": "4e7eef7c-a821-4047-9cad-eddf59581b82"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C104",
+                    "pos": {
+                        "x": 51.7,
+                        "y": 20.5
+                    },
+                    "uuid": "7f4828e1-b63e-401f-8e30-d54af9b55305"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C105",
+                    "pos": {
+                        "x": 46.45,
+                        "y": 25.0
+                    },
+                    "uuid": "6317fff4-25f6-48bc-9cdc-50256b261921"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C106",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 30.3
+                    },
+                    "uuid": "8b685f83-5c3a-4b67-9ab4-067ff74e3dd9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C107",
+                    "pos": {
+                        "x": 52.4,
+                        "y": 34.0
+                    },
+                    "uuid": "1edfb897-8d68-4d64-b480-61f3df72d5b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C108",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 31.0
+                    },
+                    "uuid": "d357f040-db91-4fb1-b2fe-68f841190752"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C109",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 35.0
+                    },
+                    "uuid": "0e8cf066-026e-417a-bee7-d389b46821f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C110",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 44.0
+                    },
+                    "uuid": "41404dce-57ec-435c-976a-7fb2188dabee"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C111",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 39.5
+                    },
+                    "uuid": "c1f63eda-098f-4557-8f2b-409c17960d0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C112",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 35.0
+                    },
+                    "uuid": "ee0726cd-6451-4721-a7f4-49fbe5dbf7bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Unpolarized capacitor')",
+            "items": [
+                {
+                    "description": "Footprint C113",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 39.5
+                    },
+                    "uuid": "d73b4406-c443-4eea-b391-f52f88bba0dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.bourns.com/docs/product-datasheets/sm8s-q.pdf')",
+            "items": [
+                {
+                    "description": "Footprint CR101",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 30.0
+                    },
+                    "uuid": "f592b691-907b-4b42-91ba-d2dbe0341742"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Zener diode')",
+            "items": [
+                {
+                    "description": "Footprint D101",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 18.0
+                    },
+                    "uuid": "5f480f17-33f3-449c-8fe6-4af6233244ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D102",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 33.0
+                    },
+                    "uuid": "af3c3a44-06f1-45f1-9f11-a0d97564a459"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint F101",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 12.0
+                    },
+                    "uuid": "1fd4454b-b39e-4863-8168-c36a1076e575"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint L101",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 14.0
+                    },
+                    "uuid": "e2334582-f7b1-4fd1-839b-290c6fd8dee2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MPN' in footprint",
+            "items": [
+                {
+                    "description": "Footprint L102",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 28.0
+                    },
+                    "uuid": "ecf73b90-21bf-407d-a5c1-58e56afe586b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint NT101",
+                    "pos": {
+                        "x": 50.8,
+                        "y": 32.15
+                    },
+                    "uuid": "1d8f882f-e994-4708-b613-f8a79dc31bcc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'MF' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 13.0
+                    },
+                    "uuid": "823fce9f-cd86-4856-b59b-ed3b89a33131"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R101",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 24.0
+                    },
+                    "uuid": "367e8596-1b2a-425e-a735-4af0df5af563"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R102",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 24.0
+                    },
+                    "uuid": "4402d5d6-83cc-428e-aa95-3ea55b98373a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R103",
+                    "pos": {
+                        "x": 34.5,
+                        "y": 47.5
+                    },
+                    "uuid": "11a6f486-c177-4435-914c-c5dd707972d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R104",
+                    "pos": {
+                        "x": 44.2,
+                        "y": 35.5
+                    },
+                    "uuid": "ef6b3ebf-1bd4-453f-895c-538fc1026635"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R105",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 35.0
+                    },
+                    "uuid": "5b22b419-5a04-4a64-96bf-dc52b38734d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R106",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 38.5
+                    },
+                    "uuid": "32057531-e5d7-4063-8921-c1210e6171c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R107",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 36.5
+                    },
+                    "uuid": "fbd1d422-b51b-4154-a2bb-645eba539c2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R108",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 38.5
+                    },
+                    "uuid": "a642df8c-11e7-4445-a9cd-0afe46fc311a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R109",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 33.0
+                    },
+                    "uuid": "f0daac51-081a-4805-9d3c-6bd618d145f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R110",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 29.25
+                    },
+                    "uuid": "6f7cd72b-5bd7-456a-921c-c5941d8ca057"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R111",
+                    "pos": {
+                        "x": 65.9,
+                        "y": 28.0
+                    },
+                    "uuid": "9f975822-7ca9-4a4c-8e31-adbdfa21fce9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R112",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 36.2
+                    },
+                    "uuid": "44d32a20-16e3-411e-8c11-1b9aed64694c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R113",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 38.2
+                    },
+                    "uuid": "c5de5faa-6dde-4954-ad10-78c7e0cf7b3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R114",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 13.0
+                    },
+                    "uuid": "74caa013-9f46-4d45-acbe-eccdf180ce82"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'Resistor')",
+            "items": [
+                {
+                    "description": "Footprint R115",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 33.0
+                    },
+                    "uuid": "130a343e-c805-4e1b-9344-c79a8229afe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 32.0
+                    },
+                    "uuid": "82503d81-4f36-4166-aea1-cf6a227385e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 32.0
+                    },
+                    "uuid": "82503d81-4f36-4166-aea1-cf6a227385e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 14.0
+                    },
+                    "uuid": "96596323-9107-4a1e-9015-0598fc252fc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 14.0
+                    },
+                    "uuid": "96596323-9107-4a1e-9015-0598fc252fc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 39.5
+                    },
+                    "uuid": "c43a22ba-2da5-44c6-8104-9bca7570ea2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 39.5
+                    },
+                    "uuid": "c43a22ba-2da5-44c6-8104-9bca7570ea2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 45.0
+                    },
+                    "uuid": "ae040b53-909b-4a77-a168-23d0d20a19a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_mismatch"
+        },
+        {
+            "description": "Field 'Description' differs (PCB: '', Schematic: 'test point')",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 45.0
+                    },
+                    "uuid": "ae040b53-909b-4a77-a168-23d0d20a19a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.ti.com/lit/gpn/lm70880-q1')",
+            "items": [
+                {
+                    "description": "Footprint U101",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 30.0
+                    },
+                    "uuid": "8b97ed3e-6da7-4d05-8259-b29f749543b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        }
+    ],
+    "source": "Power_Evaluation.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 12 [/+5V_SYS] of U101 on F.Cu",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 32.899999
+                    },
+                    "uuid": "a72f3433-9171-4f65-bdd2-f4e381e9204a"
+                },
+                {
+                    "description": "Pad 1 [/+5V_SYS] of R112 on F.Cu",
+                    "pos": {
+                        "x": 55.825,
+                        "y": 36.2
+                    },
+                    "uuid": "a3367cca-faac-486b-a006-c7ab398dea9f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [/+5V_SYS] on F.Cu, length 3.5000 mm",
+                    "pos": {
+                        "x": 64.525,
+                        "y": 31.5
+                    },
+                    "uuid": "67b8a190-b8ae-4ac7-8fd9-7704ac729b9c"
+                },
+                {
+                    "description": "Pad 1 [/+5V_SYS] of R112 on F.Cu",
+                    "pos": {
+                        "x": 55.825,
+                        "y": 36.2
+                    },
+                    "uuid": "a3367cca-faac-486b-a006-c7ab398dea9f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/VIN_BUCK] of R103 on F.Cu",
+                    "pos": {
+                        "x": 31.5375,
+                        "y": 47.5
+                    },
+                    "uuid": "bb7ab2a7-abad-46c4-9717-627c290da9a9"
+                },
+                {
+                    "description": "Pad 1 [/VIN_BUCK] of R104 on F.Cu",
+                    "pos": {
+                        "x": 44.2,
+                        "y": 36.325
+                    },
+                    "uuid": "22cc8bbd-6b6a-4fa7-bb53-184dff098e87"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/VIN_BUCK] of U101",
+                    "pos": {
+                        "x": 45.166001,
+                        "y": 29.266001
+                    },
+                    "uuid": "c9b6cd5b-febd-4e88-a32a-290bc91a059f"
+                },
+                {
+                    "description": "Pad 1 [/VIN_BUCK] of R104 on F.Cu",
+                    "pos": {
+                        "x": 44.2,
+                        "y": 36.325
+                    },
+                    "uuid": "22cc8bbd-6b6a-4fa7-bb53-184dff098e87"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/VIN_BUCK] of TP2 on F.Cu",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 14.0
+                    },
+                    "uuid": "3581a2b4-cad4-4c87-8fb1-624dd4280088"
+                },
+                {
+                    "description": "Track [/VIN_BUCK] on In2.Cu, length 10.1000 mm",
+                    "pos": {
+                        "x": 50.3,
+                        "y": 14.0
+                    },
+                    "uuid": "bd2c8d33-4235-4481-9061-829036f16ad0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(C102-Pad1)] of R103 on F.Cu",
+                    "pos": {
+                        "x": 37.4625,
+                        "y": 47.5
+                    },
+                    "uuid": "afe5046f-7355-4fca-91da-da7e991f5409"
+                },
+                {
+                    "description": "PTH pad 1 [Net-(C102-Pad1)] of C102",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 47.5
+                    },
+                    "uuid": "9d1b618c-8994-478f-ab3e-9d950de56ae8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad K [Net-(D102-PadK)] of D102 on F.Cu",
+                    "pos": {
+                        "x": 26.04,
+                        "y": 33.0
+                    },
+                    "uuid": "9552a181-5450-4b3a-bfb5-38f5b337f691"
+                },
+                {
+                    "description": "Pad 1 [Net-(D102-PadK)] of R115 on F.Cu",
+                    "pos": {
+                        "x": 33.0375,
+                        "y": 33.0
+                    },
+                    "uuid": "22acebf0-853a-4a17-898b-2368499fee78"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/VIN_PROTECTED] of C101",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 47.5
+                    },
+                    "uuid": "a91b0746-eb6f-4de3-ad11-04fa9e715291"
+                },
+                {
+                    "description": "Pad 2 [/VIN_PROTECTED] of R115 on F.Cu",
+                    "pos": {
+                        "x": 38.9625,
+                        "y": 33.0
+                    },
+                    "uuid": "ebeafc47-93b5-44ec-bee7-8fe6d47c1155"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/VIN_PROTECTED] of R115 on F.Cu",
+                    "pos": {
+                        "x": 38.9625,
+                        "y": 33.0
+                    },
+                    "uuid": "ebeafc47-93b5-44ec-bee7-8fe6d47c1155"
+                },
+                {
+                    "description": "Pad 1 [/VIN_PROTECTED] of L101 on F.Cu",
+                    "pos": {
+                        "x": 43.59,
+                        "y": 14.0
+                    },
+                    "uuid": "92195fb7-e656-4500-82d0-c18843740278"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/VIN_PROTECTED] of L101 on F.Cu",
+                    "pos": {
+                        "x": 43.59,
+                        "y": 14.0
+                    },
+                    "uuid": "92195fb7-e656-4500-82d0-c18843740278"
+                },
+                {
+                    "description": "Pad 2 [/VIN_PROTECTED] of R114 on F.Cu",
+                    "pos": {
+                        "x": 38.9625,
+                        "y": 13.0
+                    },
+                    "uuid": "52b1fb33-e908-4e62-bced-ff6de1d18bf9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [AGND] of R109 on F.Cu",
+                    "pos": {
+                        "x": 42.825,
+                        "y": 33.0
+                    },
+                    "uuid": "b6ea977e-2922-4c70-b8aa-65f96f8f9c60"
+                },
+                {
+                    "description": "Pad 1 [AGND] of R105 on F.Cu",
+                    "pos": {
+                        "x": 41.175,
+                        "y": 35.0
+                    },
+                    "uuid": "04159c64-bce2-496b-9c09-b0bbbbf2abda"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [AGND] of R107 on F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 37.325
+                    },
+                    "uuid": "46b91fdc-6cb9-41f7-b76d-12b4e18d1b01"
+                },
+                {
+                    "description": "Pad 1 [AGND] of R108 on F.Cu",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 39.325
+                    },
+                    "uuid": "8ccb1977-a252-448c-a2f5-6babcbff8bc3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [AGND] of R107 on F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 37.325
+                    },
+                    "uuid": "46b91fdc-6cb9-41f7-b76d-12b4e18d1b01"
+                },
+                {
+                    "description": "Pad 2 [AGND] of R109 on F.Cu",
+                    "pos": {
+                        "x": 42.825,
+                        "y": 33.0
+                    },
+                    "uuid": "b6ea977e-2922-4c70-b8aa-65f96f8f9c60"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [AGND] of NT101 on F.Cu",
+                    "pos": {
+                        "x": 50.3,
+                        "y": 32.15
+                    },
+                    "uuid": "2b99679e-e1d7-4ab4-8075-258124d4a1c1"
+                },
+                {
+                    "description": "Pad 1 [AGND] of R107 on F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 37.325
+                    },
+                    "uuid": "46b91fdc-6cb9-41f7-b76d-12b4e18d1b01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [AGND] of C107 on F.Cu",
+                    "pos": {
+                        "x": 52.4,
+                        "y": 33.225
+                    },
+                    "uuid": "9bf07743-36ed-4ff6-94f4-21ff9e0fbe6d"
+                },
+                {
+                    "description": "Pad 1 [AGND] of NT101 on F.Cu",
+                    "pos": {
+                        "x": 50.3,
+                        "y": 32.15
+                    },
+                    "uuid": "2b99679e-e1d7-4ab4-8075-258124d4a1c1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [AGND] of R113 on F.Cu",
+                    "pos": {
+                        "x": 55.825,
+                        "y": 38.2
+                    },
+                    "uuid": "f305ca01-a2c4-4aa5-b4df-641a7f27e818"
+                },
+                {
+                    "description": "Pad 2 [AGND] of C107 on F.Cu",
+                    "pos": {
+                        "x": 52.4,
+                        "y": 33.225
+                    },
+                    "uuid": "9bf07743-36ed-4ff6-94f4-21ff9e0fbe6d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/VDDA] of R106 on F.Cu",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 39.325
+                    },
+                    "uuid": "94740427-6b9e-4d0b-b951-c183ab2f5ae5"
+                },
+                {
+                    "description": "Pad 1 [/VDDA] of C107 on F.Cu",
+                    "pos": {
+                        "x": 52.4,
+                        "y": 34.775
+                    },
+                    "uuid": "6b81462a-1b99-4569-b174-dc83f9886e42"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/VDDA] of C107 on F.Cu",
+                    "pos": {
+                        "x": 52.4,
+                        "y": 34.775
+                    },
+                    "uuid": "6b81462a-1b99-4569-b174-dc83f9886e42"
+                },
+                {
+                    "description": "Pad 18 [/VDDA] of U101 on F.Cu",
+                    "pos": {
+                        "x": 49.899999,
+                        "y": 31.25
+                    },
+                    "uuid": "109501cd-b921-4495-9acd-c8b93d2a8382"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 1 [/VIN] of J101",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 17.0
+                    },
+                    "uuid": "8f245035-0015-4d88-9207-1f7b93f7bd27"
+                },
+                {
+                    "description": "Pad 1 [/VIN] of F101 on F.Cu",
+                    "pos": {
+                        "x": 10.545,
+                        "y": 12.0
+                    },
+                    "uuid": "74a2f0ab-b1f7-4a88-8606-a638afba59c7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/VIN_FUSED] of CR101 on F.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 30.0
+                    },
+                    "uuid": "443e38fa-414c-4d53-b31e-f6d055f6adb0"
+                },
+                {
+                    "description": "Pad 1 [/VIN_FUSED] of TP1 on F.Cu",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 32.0
+                    },
+                    "uuid": "fdd9eb8b-e06c-4826-ba94-81e3fe9d24f0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/VIN_FUSED] of F101 on F.Cu",
+                    "pos": {
+                        "x": 15.455,
+                        "y": 12.0
+                    },
+                    "uuid": "23d48d0c-1dea-4dd2-ac87-b96fc1b8d8d2"
+                },
+                {
+                    "description": "Pad 1 [/VIN_FUSED] of CR101 on F.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 30.0
+                    },
+                    "uuid": "443e38fa-414c-4d53-b31e-f6d055f6adb0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/VIN_FUSED] of D102 on F.Cu",
+                    "pos": {
+                        "x": 22.235,
+                        "y": 31.96
+                    },
+                    "uuid": "f5e16d7b-bc8c-4075-915f-2814b91769ca"
+                },
+                {
+                    "description": "Pad 1 [/VIN_FUSED] of CR101 on F.Cu",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 30.0
+                    },
+                    "uuid": "443e38fa-414c-4d53-b31e-f6d055f6adb0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/VIN_FUSED] of D102 on F.Cu",
+                    "pos": {
+                        "x": 22.235,
+                        "y": 34.04
+                    },
+                    "uuid": "528f8f82-280d-4ffc-a7df-08658daa369d"
+                },
+                {
+                    "description": "Pad 2 [/VIN_FUSED] of D102 on F.Cu",
+                    "pos": {
+                        "x": 22.235,
+                        "y": 31.96
+                    },
+                    "uuid": "f5e16d7b-bc8c-4075-915f-2814b91769ca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad D [/VIN_FUSED] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 23.92,
+                        "y": 13.0
+                    },
+                    "uuid": "876c25fe-cfdb-42d4-a6b7-e2bd41a71d7b"
+                },
+                {
+                    "description": "Pad 2 [/VIN_FUSED] of F101 on F.Cu",
+                    "pos": {
+                        "x": 15.455,
+                        "y": 12.0
+                    },
+                    "uuid": "23d48d0c-1dea-4dd2-ac87-b96fc1b8d8d2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(U101-EXTCOMP)] of R106 on F.Cu",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 37.675
+                    },
+                    "uuid": "3d7375aa-507c-4433-b193-8d46231a4eb9"
+                },
+                {
+                    "description": "Pad 15 [Net-(U101-EXTCOMP)] of U101 on F.Cu",
+                    "pos": {
+                        "x": 48.5,
+                        "y": 32.899999
+                    },
+                    "uuid": "97b59d1a-c825-4539-9761-a2988c847759"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D101-A)] of R101 on F.Cu",
+                    "pos": {
+                        "x": 23.5375,
+                        "y": 24.0
+                    },
+                    "uuid": "c7c51c46-3ecf-4155-bcc1-c0678eeee340"
+                },
+                {
+                    "description": "Pad 2 [Net-(D101-A)] of R102 on F.Cu",
+                    "pos": {
+                        "x": 29.825,
+                        "y": 24.0
+                    },
+                    "uuid": "f30ef55b-a197-4ab6-95f1-ff414c736fde"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D101-A)] of R102 on F.Cu",
+                    "pos": {
+                        "x": 29.825,
+                        "y": 24.0
+                    },
+                    "uuid": "f30ef55b-a197-4ab6-95f1-ff414c736fde"
+                },
+                {
+                    "description": "Pad 2 [Net-(D101-A)] of D101 on F.Cu",
+                    "pos": {
+                        "x": 30.65,
+                        "y": 18.0
+                    },
+                    "uuid": "133f414e-6ffc-4456-b72a-dadb34314208"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(D101-A)] of D101 on F.Cu",
+                    "pos": {
+                        "x": 30.65,
+                        "y": 18.0
+                    },
+                    "uuid": "133f414e-6ffc-4456-b72a-dadb34314208"
+                },
+                {
+                    "description": "Pad 4 [Net-(D101-A)] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 27.715,
+                        "y": 11.095
+                    },
+                    "uuid": "ef91ea53-1f2c-4f3c-bf21-a82dd2b9295c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D101-K)] of D101 on F.Cu",
+                    "pos": {
+                        "x": 27.35,
+                        "y": 18.0
+                    },
+                    "uuid": "76788221-2b4e-4b10-b5ca-d45b576e7ba8"
+                },
+                {
+                    "description": "Pad 1 [Net-(D101-K)] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 27.715,
+                        "y": 14.905
+                    },
+                    "uuid": "ccbd6f20-2108-4077-a12a-740ffb539475"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D101-K)] of D101 on F.Cu",
+                    "pos": {
+                        "x": 27.35,
+                        "y": 18.0
+                    },
+                    "uuid": "76788221-2b4e-4b10-b5ca-d45b576e7ba8"
+                },
+                {
+                    "description": "Pad 1 [Net-(D101-K)] of R102 on F.Cu",
+                    "pos": {
+                        "x": 28.175,
+                        "y": 24.0
+                    },
+                    "uuid": "bc6bb289-bd2a-49c9-851b-0053e06ffce5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [Net-(D101-K)] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 27.715,
+                        "y": 12.365
+                    },
+                    "uuid": "ef7230a7-78cb-45d3-901a-21d9260b315f"
+                },
+                {
+                    "description": "Pad 2 [Net-(D101-K)] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 27.715,
+                        "y": 13.635
+                    },
+                    "uuid": "a06f57bc-cf85-4c47-b74f-5416d8610011"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D101-K)] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 27.715,
+                        "y": 14.905
+                    },
+                    "uuid": "ccbd6f20-2108-4077-a12a-740ffb539475"
+                },
+                {
+                    "description": "Pad 2 [Net-(D101-K)] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 27.715,
+                        "y": 13.635
+                    },
+                    "uuid": "a06f57bc-cf85-4c47-b74f-5416d8610011"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(D101-K)] of R114 on F.Cu",
+                    "pos": {
+                        "x": 33.0375,
+                        "y": 13.0
+                    },
+                    "uuid": "0cb9f13c-d1b3-462d-b33a-24f50af9e68c"
+                },
+                {
+                    "description": "Pad 3 [Net-(D101-K)] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 27.715,
+                        "y": 12.365
+                    },
+                    "uuid": "ef7230a7-78cb-45d3-901a-21d9260b315f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/FB] of R112 on F.Cu",
+                    "pos": {
+                        "x": 54.175,
+                        "y": 36.2
+                    },
+                    "uuid": "1accccbf-a6a8-4675-81a3-ddfc178e92f9"
+                },
+                {
+                    "description": "Pad 16 [/FB] of U101 on F.Cu",
+                    "pos": {
+                        "x": 49.000001,
+                        "y": 32.899999
+                    },
+                    "uuid": "eb7e4c1e-c739-4e2c-98ac-f1ba8c940789"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/FB] of R113 on F.Cu",
+                    "pos": {
+                        "x": 54.175,
+                        "y": 38.2
+                    },
+                    "uuid": "1289a9a3-a608-4f9a-b798-233796d28a6a"
+                },
+                {
+                    "description": "Pad 2 [/FB] of R112 on F.Cu",
+                    "pos": {
+                        "x": 54.175,
+                        "y": 36.2
+                    },
+                    "uuid": "1accccbf-a6a8-4675-81a3-ddfc178e92f9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(U101-PFM_SYNCIN)] of R105 on F.Cu",
+                    "pos": {
+                        "x": 42.825,
+                        "y": 35.0
+                    },
+                    "uuid": "379be22e-dfc1-44cf-a846-80596ecaaad2"
+                },
+                {
+                    "description": "Pad 8 [Net-(U101-PFM_SYNCIN)] of U101 on F.Cu",
+                    "pos": {
+                        "x": 44.100001,
+                        "y": 32.250001
+                    },
+                    "uuid": "eef423e3-5aaa-47bc-8839-e752a25de1d0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 19 [/VCC] of U101 on F.Cu",
+                    "pos": {
+                        "x": 49.899999,
+                        "y": 30.750001
+                    },
+                    "uuid": "11fd2edb-f2f3-4617-bdf7-926220067c4d"
+                },
+                {
+                    "description": "Pad 1 [/VCC] of C106 on F.Cu",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 31.25
+                    },
+                    "uuid": "967f3122-7edc-4e2e-b6e9-46362cd03899"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(U101-BIAS)] of R109 on F.Cu",
+                    "pos": {
+                        "x": 41.175,
+                        "y": 33.0
+                    },
+                    "uuid": "e8880bfd-674a-4c83-b162-69a2d8a6b1a8"
+                },
+                {
+                    "description": "Pad 6 [Net-(U101-BIAS)] of U101 on F.Cu",
+                    "pos": {
+                        "x": 44.100001,
+                        "y": 31.25
+                    },
+                    "uuid": "f1caa9e5-02d9-46af-bd3b-8d7d52ecc886"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(U101-EN_UVLO)] of R104 on F.Cu",
+                    "pos": {
+                        "x": 44.2,
+                        "y": 34.675
+                    },
+                    "uuid": "f59bbb83-881d-4ab1-b8f3-33d54328384d"
+                },
+                {
+                    "description": "Pad 9 [Net-(U101-EN_UVLO)] of U101 on F.Cu",
+                    "pos": {
+                        "x": 44.999999,
+                        "y": 32.899999
+                    },
+                    "uuid": "8925e034-0d28-47e8-a697-39d072583224"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [Net-(U101-ISNS+)] on F.Cu, length 3.5275 mm",
+                    "pos": {
+                        "x": 59.41,
+                        "y": 28.0
+                    },
+                    "uuid": "740713c7-9584-4b25-b67d-853c3af6e114"
+                },
+                {
+                    "description": "Pad 11 [Net-(U101-ISNS+)] of U101 on F.Cu",
+                    "pos": {
+                        "x": 45.999999,
+                        "y": 32.899999
+                    },
+                    "uuid": "4d36c7d4-73a3-4e3b-b25a-c05f97d7525b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 13 [Net-(U101-CONFIG)] of U101 on F.Cu",
+                    "pos": {
+                        "x": 47.499999,
+                        "y": 32.899999
+                    },
+                    "uuid": "27b272ba-6044-4f84-a3c9-27e61704c3f4"
+                },
+                {
+                    "description": "Pad 2 [Net-(U101-CONFIG)] of R107 on F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 35.675
+                    },
+                    "uuid": "1434bdfa-b6e1-4a7f-813f-56b6d18f2db7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 14 [Net-(U101-RT)] of U101 on F.Cu",
+                    "pos": {
+                        "x": 48.000001,
+                        "y": 32.899999
+                    },
+                    "uuid": "50c356b8-73d5-49d3-89b7-83d69808f135"
+                },
+                {
+                    "description": "Pad 2 [Net-(U101-RT)] of R108 on F.Cu",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 37.675
+                    },
+                    "uuid": "9293f10f-b8e1-4035-95a2-9eaa72ee5e7e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items shorting two nets (nets GND and /SW)",
+            "items": [
+                {
+                    "description": "Track [GND] on F.Cu, length 0.8062 mm",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 29.35
+                    },
+                    "uuid": "8288e805-0c9a-417e-bf45-9be26972a196"
+                },
+                {
+                    "description": "Track [/SW] on F.Cu, length 1.9460 mm",
+                    "pos": {
+                        "x": 50.054,
+                        "y": 29.25
+                    },
+                    "uuid": "97acc3c3-9a9c-4a29-b808-b4d63eca01fe"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets /SW and GND)",
+            "items": [
+                {
+                    "description": "Track [/SW] on F.Cu, length 1.7678 mm",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 29.25
+                    },
+                    "uuid": "71818cd9-d4de-4376-825f-8c0fbfd5538c"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 0.8062 mm",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 29.35
+                    },
+                    "uuid": "8288e805-0c9a-417e-bf45-9be26972a196"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1500 mm; actual 0.1239 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(C108-Pad1)] of R110 on F.Cu",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 30.075
+                    },
+                    "uuid": "bd1c74c5-6b1a-4da6-a3e0-fc2419512356"
+                },
+                {
+                    "description": "Pad 2 [/SW_BOOT] of C108 on F.Cu",
+                    "pos": {
+                        "x": 41.775,
+                        "y": 31.0
+                    },
+                    "uuid": "e9e4a053-6ff2-43df-9ab1-a3187aef38e5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R115",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 33.0
+                    },
+                    "uuid": "130a343e-c805-4e1b-9344-c79a8229afe6"
+                },
+                {
+                    "description": "Footprint C108",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 31.0
+                    },
+                    "uuid": "d357f040-db91-4fb1-b2fe-68f841190752"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C103",
+                    "pos": {
+                        "x": 43.8,
+                        "y": 20.5
+                    },
+                    "uuid": "4e7eef7c-a821-4047-9cad-eddf59581b82"
+                },
+                {
+                    "description": "Footprint L101",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 14.0
+                    },
+                    "uuid": "e2334582-f7b1-4fd1-839b-290c6fd8dee2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R105",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 35.0
+                    },
+                    "uuid": "5b22b419-5a04-4a64-96bf-dc52b38734d7"
+                },
+                {
+                    "description": "Footprint R104",
+                    "pos": {
+                        "x": 44.2,
+                        "y": 35.5
+                    },
+                    "uuid": "ef6b3ebf-1bd4-453f-895c-538fc1026635"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J102",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 29.0
+                    },
+                    "uuid": "6079099c-1f0e-4542-a094-5a4ff6af2cd7"
+                },
+                {
+                    "description": "Footprint R111",
+                    "pos": {
+                        "x": 65.9,
+                        "y": 28.0
+                    },
+                    "uuid": "9f975822-7ca9-4a4c-8e31-adbdfa21fce9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R110",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 29.25
+                    },
+                    "uuid": "6f7cd72b-5bd7-456a-921c-c5941d8ca057"
+                },
+                {
+                    "description": "Footprint C108",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 31.0
+                    },
+                    "uuid": "d357f040-db91-4fb1-b2fe-68f841190752"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C104",
+                    "pos": {
+                        "x": 51.7,
+                        "y": 20.5
+                    },
+                    "uuid": "7f4828e1-b63e-401f-8e30-d54af9b55305"
+                },
+                {
+                    "description": "Footprint L101",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 14.0
+                    },
+                    "uuid": "e2334582-f7b1-4fd1-839b-290c6fd8dee2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint C106",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 30.3
+                    },
+                    "uuid": "8b685f83-5c3a-4b67-9ab4-067ff74e3dd9"
+                },
+                {
+                    "description": "Footprint L102",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 28.0
+                    },
+                    "uuid": "ecf73b90-21bf-407d-a5c1-58e56afe586b"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U101",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 30.0
+                    },
+                    "uuid": "8b97ed3e-6da7-4d05-8259-b29f749543b2"
+                },
+                {
+                    "description": "Footprint R109",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 33.0
+                    },
+                    "uuid": "f0daac51-081a-4805-9d3c-6bd618d145f2"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint J101",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 17.0
+                    },
+                    "uuid": "d08aab05-9193-4029-b011-67a57b5a808f"
+                },
+                {
+                    "description": "Footprint CR101",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 30.0
+                    },
+                    "uuid": "f592b691-907b-4b42-91ba-d2dbe0341742"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [/SW] on F.Cu, length 1.7678 mm",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 29.25
+                    },
+                    "uuid": "71818cd9-d4de-4376-825f-8c0fbfd5538c"
+                },
+                {
+                    "description": "Pad 2 [GND] of C106 on F.Cu",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 29.35
+                    },
+                    "uuid": "39fdfe86-0620-4200-8073-3dcaf1540a54"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [/SW] on F.Cu, length 1.9460 mm",
+                    "pos": {
+                        "x": 50.054,
+                        "y": 29.25
+                    },
+                    "uuid": "97acc3c3-9a9c-4a29-b808-b4d63eca01fe"
+                },
+                {
+                    "description": "Pad 2 [GND] of C106 on F.Cu",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 29.35
+                    },
+                    "uuid": "39fdfe86-0620-4200-8073-3dcaf1540a54"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Footprint 'C_1210_3225Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C109",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 35.0
+                    },
+                    "uuid": "0e8cf066-026e-417a-bee7-d389b46821f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_2512_6332Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R103",
+                    "pos": {
+                        "x": 34.5,
+                        "y": 47.5
+                    },
+                    "uuid": "11a6f486-c177-4435-914c-c5dd707972d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_2512_6332Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R115",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 33.0
+                    },
+                    "uuid": "130a343e-c805-4e1b-9344-c79a8229afe6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C107",
+                    "pos": {
+                        "x": 52.4,
+                        "y": 34.0
+                    },
+                    "uuid": "1edfb897-8d68-4d64-b480-61f3df72d5b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Fuse_Littelfuse-NANO2-451_453' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint F101",
+                    "pos": {
+                        "x": 13.0,
+                        "y": 12.0
+                    },
+                    "uuid": "1fd4454b-b39e-4863-8168-c36a1076e575"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R106",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 38.5
+                    },
+                    "uuid": "32057531-e5d7-4063-8921-c1210e6171c0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_1206_3216Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R101",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 24.0
+                    },
+                    "uuid": "367e8596-1b2a-425e-a735-4af0df5af563"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C110",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 44.0
+                    },
+                    "uuid": "41404dce-57ec-435c-976a-7fb2188dabee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R102",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 24.0
+                    },
+                    "uuid": "4402d5d6-83cc-428e-aa95-3ea55b98373a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R112",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 36.2
+                    },
+                    "uuid": "44d32a20-16e3-411e-8c11-1b9aed64694c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_2220_5750Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C103",
+                    "pos": {
+                        "x": 43.8,
+                        "y": 20.5
+                    },
+                    "uuid": "4e7eef7c-a821-4047-9cad-eddf59581b82"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R105",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 35.0
+                    },
+                    "uuid": "5b22b419-5a04-4a64-96bf-dc52b38734d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'D_SOD-123' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint D101",
+                    "pos": {
+                        "x": 29.0,
+                        "y": 18.0
+                    },
+                    "uuid": "5f480f17-33f3-449c-8fe6-4af6233244ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint J102",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 29.0
+                    },
+                    "uuid": "6079099c-1f0e-4542-a094-5a4ff6af2cd7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C105",
+                    "pos": {
+                        "x": 46.45,
+                        "y": 25.0
+                    },
+                    "uuid": "6317fff4-25f6-48bc-9cdc-50256b261921"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R110",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 29.25
+                    },
+                    "uuid": "6f7cd72b-5bd7-456a-921c-c5941d8ca057"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_2512_6332Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R114",
+                    "pos": {
+                        "x": 36.0,
+                        "y": 13.0
+                    },
+                    "uuid": "74caa013-9f46-4d45-acbe-eccdf180ce82"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C102",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 47.5
+                    },
+                    "uuid": "79113197-8143-4668-9e8f-d75aebe21d9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_2220_5750Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C104",
+                    "pos": {
+                        "x": 51.7,
+                        "y": 20.5
+                    },
+                    "uuid": "7f4828e1-b63e-401f-8e30-d54af9b55305"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TestPoint_Pad_D2.0mm' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 7.0,
+                        "y": 32.0
+                    },
+                    "uuid": "82503d81-4f36-4166-aea1-cf6a227385e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CP_Radial_D10.0mm_P5.00mm' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C101",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 47.5
+                    },
+                    "uuid": "87b1b771-266e-4f1f-b9e4-f037a9098b2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0805_2012Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C106",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 30.3
+                    },
+                    "uuid": "8b685f83-5c3a-4b67-9ab4-067ff74e3dd9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TestPoint_Pad_D2.0mm' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 14.0
+                    },
+                    "uuid": "96596323-9107-4a1e-9015-0598fc252fc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_2512_6332Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R111",
+                    "pos": {
+                        "x": 65.9,
+                        "y": 28.0
+                    },
+                    "uuid": "9f975822-7ca9-4a4c-8e31-adbdfa21fce9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R108",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 38.5
+                    },
+                    "uuid": "a642df8c-11e7-4445-a9cd-0afe46fc311a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TestPoint_Pad_D2.0mm' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 45.0
+                    },
+                    "uuid": "ae040b53-909b-4a77-a168-23d0d20a19a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TO-277A_Vishay_1_2_K' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint D102",
+                    "pos": {
+                        "x": 25.0,
+                        "y": 33.0
+                    },
+                    "uuid": "af3c3a44-06f1-45f1-9f11-a0d97564a459"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1210_3225Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C111",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 39.5
+                    },
+                    "uuid": "c1f63eda-098f-4557-8f2b-409c17960d0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TestPoint_Pad_D2.0mm' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 39.5
+                    },
+                    "uuid": "c43a22ba-2da5-44c6-8104-9bca7570ea2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R113",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 38.2
+                    },
+                    "uuid": "c5de5faa-6dde-4954-ad10-78c7e0cf7b3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint J101",
+                    "pos": {
+                        "x": 6.0,
+                        "y": 17.0
+                    },
+                    "uuid": "d08aab05-9193-4029-b011-67a57b5a808f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C108",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 31.0
+                    },
+                    "uuid": "d357f040-db91-4fb1-b2fe-68f841190752"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1210_3225Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C113",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 39.5
+                    },
+                    "uuid": "d73b4406-c443-4eea-b391-f52f88bba0dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'L_Coilcraft_XAL7070-XXX' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint L101",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 14.0
+                    },
+                    "uuid": "e2334582-f7b1-4fd1-839b-290c6fd8dee2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'L_Coilcraft_XAL7070-XXX' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint L102",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 28.0
+                    },
+                    "uuid": "ecf73b90-21bf-407d-a5c1-58e56afe586b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_1210_3225Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint C112",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 35.0
+                    },
+                    "uuid": "ee0726cd-6451-4721-a7f4-49fbe5dbf7bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R104",
+                    "pos": {
+                        "x": 44.2,
+                        "y": 35.5
+                    },
+                    "uuid": "ef6b3ebf-1bd4-453f-895c-538fc1026635"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R109",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 33.0
+                    },
+                    "uuid": "f0daac51-081a-4805-9d3c-6bd618d145f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Bourns_SM8S_DO218AB' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint CR101",
+                    "pos": {
+                        "x": 15.0,
+                        "y": 30.0
+                    },
+                    "uuid": "f592b691-907b-4b42-91ba-d2dbe0341742"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'CANHat_RevC'",
+            "items": [
+                {
+                    "description": "Footprint R107",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 36.5
+                    },
+                    "uuid": "fbd1d422-b51b-4154-a2bb-645eba539c2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'FIT ONE LINK - POWER OFF TO CHANGE' on F.Silkscreen",
+                    "pos": {
+                        "x": 51.0,
+                        "y": 51.8
+                    },
+                    "uuid": "764b07d5-5781-4cc1-8d5b-f2c6ea304c2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        }
+    ]
+}

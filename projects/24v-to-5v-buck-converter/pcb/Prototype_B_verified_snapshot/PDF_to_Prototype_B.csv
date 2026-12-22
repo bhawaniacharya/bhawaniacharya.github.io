@@ -1,0 +1,36 @@
+PDF reference,Prototype B reference,Implementation
+J101,J1,Input connector
+F101,F1,T2A / 125VDC; SMD fuse replaces A through-hole fast fuse
+CR101,CR1,SM8S33CA-Q and DO-218AB footprint
+Q101,D2,Replace MOSFET by STPS5H100B series Schottky
+D101/R101/R102,removed,MOSFET gate protection and bias network
+C101,C12,47uF / 100V
+L101,L2,1uH; corrected MPN XAL7070-102MEC
+R103,R7,0R / 1W as PDF; no deliberate damping resistance
+C102,C10,47uF / 100V
+C103,C1,10uF / 100V; 2220
+C104,C3,10uF / 100V; 2220
+C105,C2,100nF / 100V
+U101,U1,LM70880QRRXRQ1
+R104,direct connection,EN/UVLO tied to VIN
+R105,direct connection,PFM/SYNCIN tied to AGND
+R106,R1,100k to VDDA selects internal compensation
+R107,R2,29.4k / 1%
+R108,R3,54.9k / 1%
+R109,direct connection,BIAS tied to AGND
+R110,R11,1R bootstrap series resistor
+C106,C4,4.7uF / 16V
+C107,C7,100nF / 16V
+C108,C8,47nF / 25V
+L102,L1,3.3uH
+R111,R4,5mR / 1W
+R112,R5,54.9k / 0.1%
+R113,R6,10.2k / 0.1%
+C109,C9,47uF / 10V; corrected from output-FB to output-PGND
+C110,C13,100nF / 10V
+C111,C14,4.7uF / 10V
+C112,C15,47uF / 10V
+C113,C19,47uF / 10V
+NT101,NT1,AGND-PGND net tie
+TP1/TP2/TP3,TP1/TP2/TP3,Input/filtered input/output test pads
+new,J2/TP4,Standalone output connector / ground test pad

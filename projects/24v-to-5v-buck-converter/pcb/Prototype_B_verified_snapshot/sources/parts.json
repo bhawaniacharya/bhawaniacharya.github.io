@@ -1,0 +1,690 @@
+[
+  {
+    "ref": "J1",
+    "key": "Conn_01x02",
+    "value": "18-32V DC IN",
+    "footprint": "BenchPower:Terminal_5.08_2P",
+    "nets": {
+      "1": "VIN_IN",
+      "2": "PGND"
+    },
+    "xy": [
+      34.29,
+      43.18
+    ],
+    "mpn": "1715721",
+    "note": "",
+    "rot": 0,
+    "uuid": "d646f8c0-3705-5043-839d-341f13bfb3c6"
+  },
+  {
+    "ref": "F1",
+    "key": "Fuse",
+    "value": "T2A / 125VDC",
+    "footprint": "BenchPower:Fuse_Littelfuse-NANO2-451_453",
+    "nets": {
+      "1": "VIN_IN",
+      "2": "VIN_FUSED"
+    },
+    "xy": [
+      63.5,
+      43.18
+    ],
+    "mpn": "0454002.MR",
+    "note": "PDF F101; NANO2 454 body/land dimensions must be checked against selected manufacturer drawing",
+    "rot": 90,
+    "uuid": "5c9d1578-17da-5088-8fc3-b523fa012ab7"
+  },
+  {
+    "ref": "CR1",
+    "key": "D_TVS",
+    "value": "SM8S33CA-Q",
+    "footprint": "BenchPower:Bourns_SM8S_DO218AB",
+    "nets": {
+      "1": "VIN_FUSED",
+      "2": "PGND"
+    },
+    "xy": [
+      91.44,
+      43.18
+    ],
+    "mpn": "SM8S33CA-Q",
+    "note": "PDF CR101; Bourns DO-218AB. Surge qualification remains unmeasured.",
+    "rot": 90,
+    "uuid": "d681df59-f27f-57f5-aadc-671986277919"
+  },
+  {
+    "ref": "C12",
+    "key": "C_Polarized",
+    "value": "47u / 100V",
+    "footprint": "BenchPower:CP_Radial_D10.0mm_P5.00mm",
+    "nets": {
+      "1": "VIN_PROTECTED",
+      "2": "PGND"
+    },
+    "xy": [
+      257.81,
+      43.18
+    ],
+    "mpn": "47uF 100V radial; D10mm P5mm maximum",
+    "note": "PDF C101/C102; procure matching envelope and verify ESR/ripple rating",
+    "rot": 0,
+    "uuid": "b828ca19-5cbb-5377-a6ff-9fc4b3377c72"
+  },
+  {
+    "ref": "L2",
+    "key": "L",
+    "value": "1uH",
+    "footprint": "BenchPower:L_Coilcraft_XAL7070-XXX",
+    "nets": {
+      "1": "VIN_PROTECTED",
+      "2": "VIN_FILTERED"
+    },
+    "xy": [
+      292.1,
+      43.18
+    ],
+    "mpn": "XAL7070-102MEC",
+    "note": "PDF L101; corrected 1uH ordering code",
+    "rot": 90,
+    "uuid": "272b8311-831a-59a6-a1a9-f1221631cfff"
+  },
+  {
+    "ref": "R7",
+    "key": "R",
+    "value": "0R / 1W",
+    "footprint": "BenchPower:R_2512_6332Metric",
+    "nets": {
+      "1": "DAMP",
+      "2": "VIN_FILTERED"
+    },
+    "xy": [
+      330.2,
+      43.18
+    ],
+    "mpn": "2512 0-ohm jumper, >=2A",
+    "note": "PDF R103=0 ohm; no deliberate RC damping. Validate input-filter interaction on bench.",
+    "rot": 0,
+    "uuid": "2dd3002b-08bb-5fe5-9e93-8bd62b8414ee"
+  },
+  {
+    "ref": "C10",
+    "key": "C_Polarized",
+    "value": "47u / 100V",
+    "footprint": "BenchPower:CP_Radial_D10.0mm_P5.00mm",
+    "nets": {
+      "1": "DAMP",
+      "2": "PGND"
+    },
+    "xy": [
+      367.03000000000003,
+      43.18
+    ],
+    "mpn": "47uF 100V radial; D10mm P5mm maximum",
+    "note": "PDF C101/C102; procure matching envelope and verify ESR/ripple rating",
+    "rot": 0,
+    "uuid": "fc49299f-1b8f-5943-b758-b38d027678b4"
+  },
+  {
+    "ref": "C1",
+    "key": "C",
+    "value": "10u / 100V",
+    "footprint": "BenchPower:C_2220_5750Metric",
+    "nets": {
+      "1": "VIN_FILTERED",
+      "2": "PGND"
+    },
+    "xy": [
+      33.02,
+      82.55
+    ],
+    "mpn": "22201C106MAT2A",
+    "note": "PDF C103/C104; 2220 X7R; check DC-bias effective capacitance",
+    "rot": 0,
+    "uuid": "6e58acce-27a8-5d8f-9a1b-a116c5a3261c"
+  },
+  {
+    "ref": "C3",
+    "key": "C",
+    "value": "10u / 100V",
+    "footprint": "BenchPower:C_2220_5750Metric",
+    "nets": {
+      "1": "VIN_FILTERED",
+      "2": "PGND"
+    },
+    "xy": [
+      66.04,
+      82.55
+    ],
+    "mpn": "22201C106MAT2A",
+    "note": "PDF C103/C104; 2220 X7R; check DC-bias effective capacitance",
+    "rot": 0,
+    "uuid": "8ffac16e-785a-5e15-8d5e-cefd25093eab"
+  },
+  {
+    "ref": "C2",
+    "key": "C",
+    "value": "100n / 100V",
+    "footprint": "BenchPower:C_0603_1608Metric",
+    "nets": {
+      "1": "VIN_FILTERED",
+      "2": "PGND"
+    },
+    "xy": [
+      165.1,
+      82.55
+    ],
+    "mpn": "GCJ188R72A104KA01D",
+    "note": "",
+    "rot": 0,
+    "uuid": "d96e4d07-5e03-5353-a304-1d925631c61a"
+  },
+  {
+    "ref": "U1",
+    "key": "LM70880QRRXRQ1",
+    "value": "LM70880QRRXRQ1",
+    "footprint": "BenchPower:LM70880_RRX0029B",
+    "nets": {
+      "1": "VIN_FILTERED",
+      "2": "VIN_FILTERED",
+      "3": "VIN_FILTERED",
+      "27": "VIN_FILTERED",
+      "28": "VIN_FILTERED",
+      "29": "VIN_FILTERED",
+      "4": "CBOOT",
+      "5": "SW_BOOT",
+      "6": "AGND",
+      "7": null,
+      "8": "AGND",
+      "9": "VIN_FILTERED",
+      "10": null,
+      "11": "ISNS",
+      "12": "VOUT_5V1",
+      "13": "CONFIG",
+      "14": "RT",
+      "15": "COMP",
+      "16": "FB",
+      "17": "AGND",
+      "18": "VDDA",
+      "19": "VCC",
+      "20": "SW",
+      "21": "SW",
+      "22": "SW",
+      "23": "PGND",
+      "24": "PGND",
+      "25": "PGND",
+      "26": "PGND",
+      "30": "PGND"
+    },
+    "xy": [
+      80.01,
+      151.13
+    ],
+    "mpn": "LM70880QRRXRQ1",
+    "note": "",
+    "rot": 0,
+    "uuid": "7db7c847-cd40-5ffc-a010-38206c0194be"
+  },
+  {
+    "ref": "R11",
+    "key": "R",
+    "value": "1R",
+    "footprint": "BenchPower:R_0402_1005Metric",
+    "nets": {
+      "1": "CBOOT",
+      "2": "BOOT_R"
+    },
+    "xy": [
+      147.32,
+      128.27
+    ],
+    "mpn": "Generic 0402 1R 1%",
+    "note": "",
+    "rot": 0,
+    "uuid": "65eec79f-60e1-5c5a-8fe1-29f014dd3f0e"
+  },
+  {
+    "ref": "C8",
+    "key": "C",
+    "value": "47n / 25V",
+    "footprint": "BenchPower:C_0402_1005Metric",
+    "nets": {
+      "1": "BOOT_R",
+      "2": "SW_BOOT"
+    },
+    "xy": [
+      181.61,
+      128.27
+    ],
+    "mpn": "GRM155R71E473KA88D",
+    "note": "",
+    "rot": 0,
+    "uuid": "e790e0dd-b12d-5fea-8204-573318fd4b71"
+  },
+  {
+    "ref": "L1",
+    "key": "L",
+    "value": "3.3uH",
+    "footprint": "BenchPower:L_Coilcraft_XAL7070-XXX",
+    "nets": {
+      "1": "SW",
+      "2": "ISNS"
+    },
+    "xy": [
+      224.79,
+      128.27
+    ],
+    "mpn": "XAL7070-332MEC",
+    "note": "Dot to SW; 19.4A saturation at 25C, verify hot behavior",
+    "rot": 90,
+    "uuid": "c1a15bdd-3cf2-5461-9042-876ced2fffce"
+  },
+  {
+    "ref": "R4",
+    "key": "R",
+    "value": "5mR / 1W",
+    "footprint": "BenchPower:R_2512_6332Metric",
+    "nets": {
+      "1": "ISNS",
+      "2": "VOUT_5V1"
+    },
+    "xy": [
+      266.7,
+      128.27
+    ],
+    "mpn": "WSL2512R0050FEA",
+    "note": "Kelvin sense at pads",
+    "rot": 90,
+    "uuid": "8d7f76ae-1c0a-59c3-b311-959a84b3f600"
+  },
+  {
+    "ref": "C9",
+    "key": "C",
+    "value": "47u / 10V",
+    "footprint": "BenchPower:C_1210_3225Metric",
+    "nets": {
+      "1": "VOUT_5V1",
+      "2": "PGND"
+    },
+    "xy": [
+      240.03,
+      166.37
+    ],
+    "mpn": "GRM32ER71A476KE15L",
+    "note": "PDF C109 corrected: output-to-PGND, not output-to-FB; user delegated correction",
+    "rot": 0,
+    "uuid": "9cb5e454-a6f4-549f-8d92-7898566b880a"
+  },
+  {
+    "ref": "C13",
+    "key": "C",
+    "value": "100n / 10V",
+    "footprint": "BenchPower:C_1210_3225Metric",
+    "nets": {
+      "1": "VOUT_5V1",
+      "2": "PGND"
+    },
+    "xy": [
+      275.59000000000003,
+      166.37
+    ],
+    "mpn": "1210 100nF X7R >=10V",
+    "note": "PDF C110",
+    "rot": 0,
+    "uuid": "d2e1e61a-cf7a-5fb7-aa64-123b0f9cce20"
+  },
+  {
+    "ref": "C14",
+    "key": "C",
+    "value": "4.7u / 10V",
+    "footprint": "BenchPower:C_1210_3225Metric",
+    "nets": {
+      "1": "VOUT_5V1",
+      "2": "PGND"
+    },
+    "xy": [
+      312.42,
+      166.37
+    ],
+    "mpn": "1210 4.7uF X7R >=10V",
+    "note": "PDF C111",
+    "rot": 0,
+    "uuid": "70ee4777-a6d3-529a-9d9f-e847d45dab26"
+  },
+  {
+    "ref": "C15",
+    "key": "C",
+    "value": "47u / 10V",
+    "footprint": "BenchPower:C_1210_3225Metric",
+    "nets": {
+      "1": "VOUT_5V1",
+      "2": "PGND"
+    },
+    "xy": [
+      347.98,
+      166.37
+    ],
+    "mpn": "GRM32ER71A476KE15L",
+    "note": "",
+    "rot": 0,
+    "uuid": "e3b7db33-6631-5d35-a7d9-3173e88ef5d6"
+  },
+  {
+    "ref": "J2",
+    "key": "Conn_01x02",
+    "value": "5.1V OUT / target 5A",
+    "footprint": "BenchPower:Terminal_5.08_2P",
+    "nets": {
+      "1": "VOUT_5V1",
+      "2": "PGND"
+    },
+    "xy": [
+      372.11,
+      128.27
+    ],
+    "mpn": "1715721",
+    "note": "",
+    "rot": 0,
+    "uuid": "fefc8d17-bd11-56c7-8b0a-1953308be6d1"
+  },
+  {
+    "ref": "C4",
+    "key": "C",
+    "value": "4.7u / 16V",
+    "footprint": "BenchPower:C_0805_2012Metric",
+    "nets": {
+      "1": "VCC",
+      "2": "PGND"
+    },
+    "xy": [
+      147.32,
+      166.37
+    ],
+    "mpn": "GRM21BR71C475KA73L",
+    "note": "",
+    "rot": 0,
+    "uuid": "a1f5a010-ecf6-5083-baf7-f899f1732ee9"
+  },
+  {
+    "ref": "C7",
+    "key": "C",
+    "value": "100n / 16V",
+    "footprint": "BenchPower:C_0402_1005Metric",
+    "nets": {
+      "1": "VDDA",
+      "2": "AGND"
+    },
+    "xy": [
+      185.42000000000002,
+      166.37
+    ],
+    "mpn": "C0402C104K4RACTU",
+    "note": "",
+    "rot": 0,
+    "uuid": "f0936b42-6ca8-53b1-bd99-c729bb7dc39d"
+  },
+  {
+    "ref": "R2",
+    "key": "R",
+    "value": "29.4k / 1%",
+    "footprint": "BenchPower:R_0402_1005Metric",
+    "nets": {
+      "1": "AGND",
+      "2": "CONFIG"
+    },
+    "xy": [
+      33.02,
+      226.06
+    ],
+    "mpn": "Generic 0402 29.4k 1%",
+    "note": "",
+    "rot": 0,
+    "uuid": "c32a865a-6827-51ac-8c49-eb8a8478452a"
+  },
+  {
+    "ref": "R3",
+    "key": "R",
+    "value": "54.9k / 1%",
+    "footprint": "BenchPower:R_0402_1005Metric",
+    "nets": {
+      "1": "AGND",
+      "2": "RT"
+    },
+    "xy": [
+      68.58,
+      226.06
+    ],
+    "mpn": "Generic 0402 54.9k 1%",
+    "note": "",
+    "rot": 0,
+    "uuid": "7094cf9d-714d-546b-8167-24698fecf959"
+  },
+  {
+    "ref": "R1",
+    "key": "R",
+    "value": "100k / 1%",
+    "footprint": "BenchPower:R_0402_1005Metric",
+    "nets": {
+      "1": "VDDA",
+      "2": "COMP"
+    },
+    "xy": [
+      105.41,
+      226.06
+    ],
+    "mpn": "0402 100k 1%",
+    "note": "PDF R106; selects internal compensation, TI Table 5-1",
+    "rot": 0,
+    "uuid": "7c231b38-9ea7-5780-b43f-c483b2764116"
+  },
+  {
+    "ref": "R5",
+    "key": "R",
+    "value": "54.9k / 0.1%",
+    "footprint": "BenchPower:R_0402_1005Metric",
+    "nets": {
+      "1": "FB",
+      "2": "VOUT_5V1"
+    },
+    "xy": [
+      213.36,
+      226.06
+    ],
+    "mpn": "Generic 0402 54.9k 0.1%",
+    "note": "",
+    "rot": 0,
+    "uuid": "6f5f29e3-3efb-5984-9299-6f58aeda72a6"
+  },
+  {
+    "ref": "R6",
+    "key": "R",
+    "value": "10.2k / 0.1%",
+    "footprint": "BenchPower:R_0402_1005Metric",
+    "nets": {
+      "1": "AGND",
+      "2": "FB"
+    },
+    "xy": [
+      250.19,
+      226.06
+    ],
+    "mpn": "Generic 0402 10.2k 0.1%",
+    "note": "",
+    "rot": 0,
+    "uuid": "3b3c0af6-5546-5c1c-9eaf-127f6b76a996"
+  },
+  {
+    "ref": "NT1",
+    "key": "NetTie_2",
+    "value": "AGND-PGND",
+    "footprint": "BenchPower:NetTie-2_SMD_Pad0.5mm",
+    "nets": {
+      "1": "AGND",
+      "2": "PGND"
+    },
+    "xy": [
+      290.83,
+      226.06
+    ],
+    "mpn": "PCB copper net tie",
+    "note": "",
+    "rot": 0,
+    "uuid": "d536ad15-ed4f-5a83-a8ea-21a4254c55cb"
+  },
+  {
+    "ref": "TP1",
+    "key": "TestPoint",
+    "value": "VIN_IN",
+    "footprint": "BenchPower:TestPoint_Pad_D1.5mm",
+    "nets": {
+      "1": "VIN_IN"
+    },
+    "xy": [
+      326.39,
+      218.44
+    ],
+    "mpn": "Exposed 1.5mm copper test pad",
+    "note": "",
+    "rot": 0,
+    "uuid": "fd40721b-2cd4-56ad-b501-d23582f7a5b8"
+  },
+  {
+    "ref": "TP2",
+    "key": "TestPoint",
+    "value": "VIN_FILTERED",
+    "footprint": "BenchPower:TestPoint_Pad_D1.5mm",
+    "nets": {
+      "1": "VIN_FILTERED"
+    },
+    "xy": [
+      364.49,
+      218.44
+    ],
+    "mpn": "Exposed 1.5mm copper test pad",
+    "note": "",
+    "rot": 0,
+    "uuid": "59a7402d-cbdd-5da7-9a79-f9f6c130c394"
+  },
+  {
+    "ref": "TP3",
+    "key": "TestPoint",
+    "value": "VOUT_5V1",
+    "footprint": "BenchPower:TestPoint_Pad_D1.5mm",
+    "nets": {
+      "1": "VOUT_5V1"
+    },
+    "xy": [
+      326.39,
+      242.57
+    ],
+    "mpn": "Exposed 1.5mm copper test pad",
+    "note": "",
+    "rot": 0,
+    "uuid": "8e17a8bb-d588-5f24-b6b9-081e5910a485"
+  },
+  {
+    "ref": "TP4",
+    "key": "TestPoint",
+    "value": "PGND",
+    "footprint": "BenchPower:TestPoint_Pad_D1.5mm",
+    "nets": {
+      "1": "PGND"
+    },
+    "xy": [
+      364.49,
+      242.57
+    ],
+    "mpn": "Exposed 1.5mm copper test pad",
+    "note": "",
+    "rot": 0,
+    "uuid": "b83a95fd-41b0-564b-bbd3-df4d3360a11e"
+  },
+  {
+    "ref": "#FLG01",
+    "key": "PWR_FLAG",
+    "value": "PWR_FLAG",
+    "footprint": "",
+    "nets": {
+      "1": "VIN_FILTERED"
+    },
+    "xy": [
+      33.02,
+      260.35
+    ],
+    "mpn": "",
+    "note": "",
+    "rot": 0,
+    "uuid": "2b7de594-691b-5e1a-9226-78021e779013"
+  },
+  {
+    "ref": "#FLG02",
+    "key": "PWR_FLAG",
+    "value": "PWR_FLAG",
+    "footprint": "",
+    "nets": {
+      "1": "PGND"
+    },
+    "xy": [
+      72.39,
+      260.35
+    ],
+    "mpn": "",
+    "note": "",
+    "rot": 0,
+    "uuid": "276dbbb0-25b6-50ac-8745-430453e8f8a6"
+  },
+  {
+    "ref": "#FLG03",
+    "key": "PWR_FLAG",
+    "value": "PWR_FLAG",
+    "footprint": "",
+    "nets": {
+      "1": "AGND"
+    },
+    "xy": [
+      106.68,
+      260.35
+    ],
+    "mpn": "",
+    "note": "",
+    "rot": 0,
+    "uuid": "c5c4f4de-3c9c-5027-b2e6-24b6cd085f66"
+  },
+  {
+    "ref": "C19",
+    "key": "C",
+    "value": "47u / 10V",
+    "footprint": "BenchPower:C_1210_3225Metric",
+    "nets": {
+      "1": "VOUT_5V1",
+      "2": "PGND"
+    },
+    "xy": [
+      382.27,
+      166.37
+    ],
+    "mpn": "GRM32ER71A476KE15L",
+    "note": "PDF C113; third 47uF output capacitor",
+    "rot": 0,
+    "uuid": "d0122e36-622f-5a15-abf9-599c1b1a3b7a"
+  },
+  {
+    "ref": "D2",
+    "key": "D_Schottky",
+    "value": "STPS5H100B",
+    "footprint": "BenchPower:STPS5H100B_DPAK",
+    "nets": {
+      "1": "VIN_FUSED",
+      "2": "VIN_PROTECTED",
+      "3": null
+    },
+    "xy": [
+      125.73,
+      44.45
+    ],
+    "mpn": "STPS5H100B",
+    "note": "A=1 to fuse; K=2/tab to filter. Pin3 NC absent on DPAK diode.",
+    "rot": 180,
+    "uuid": "25bebce4-b7d8-5c60-9793-dcf6bca6616d"
+  }
+]

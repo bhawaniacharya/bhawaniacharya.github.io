@@ -21,3 +21,9 @@
 - `tests/`
 
 Edit `index.html` to update the public project page.
+
+## Recovered materials
+
+- `src/screw_inspection.py` - the user's Python source from the earlier screw-detection conversation, with the trailing chat question removed. Python syntax checked; camera and detection behavior have not been retested.
+- `docs/task2_image.pdf` - original assignment/reference document recovered from the project conversation.
+- `images/` - two original inspection screenshots.

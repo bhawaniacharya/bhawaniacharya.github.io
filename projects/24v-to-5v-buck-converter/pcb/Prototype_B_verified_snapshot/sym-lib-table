@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "BenchPower")(type "KiCad")(uri "${KIPRJMOD}/libraries/BenchPower.kicad_sym")(options "")(descr "Project-local symbols")))

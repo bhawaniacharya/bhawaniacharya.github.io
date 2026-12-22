@@ -1,0 +1,54 @@
+* Automotive 12/24 V to 5 V power-module first-pass simulation
+* Purpose: front-end voltage and TVS energy screening, not ISO compliance proof.
+* Assumptions: 24 V nominal, 5 V/2 A output, 90% averaged buck efficiency.
+
+.param Vsurge=58
+.param Pout=10
+.param Eta=0.90
+
+* Battery profile: startup followed by a 400 ms load-dump plateau.
+Vbat BAT 0 PWL(0 0 1m 24 10m 24 10.1m {Vsurge} 410.1m {Vsurge} 410.2m 24 500m 24)
+
+* Representative harness/source resistance and fuse resistance.
+* The fuse is not a thermal fuse model; verify its time-current curve separately.
+Rsource BAT FUSED 2
+Rfuse FUSED PROTECTED 50m
+
+* First-order SMBJ36A-Q approximation:
+* 40 V breakdown and about 58.1 V at 10.4 A for a 10/1000 us pulse.
+* This simplified diode does not model transient thermal failure.
+DTVS 0 PROTECTED SMBJ36A_APPROX
+.model SMBJ36A_APPROX D(BV=40 IBV=1m RS=1.74 N=1 CJO=1n)
+
+* Input capacitors with representative ESR values.
+Rbulk PROTECTED BULK_ESR 80m
+Cbulk BULK_ESR 0 100u IC=0
+Rcer PROTECTED CER_ESR 10m
+Ccer CER_ESR 0 9.5u IC=0
+Cfast PROTECTED 0 100n IC=0
+
+* Averaged LM76005-Q1 input-power model.
+* It is intentionally not a switching model and cannot predict SW-node EMI/ripple.
+BbuckLoad PROTECTED 0 I=if(V(PROTECTED)>6,Pout/(Eta*V(PROTECTED)),0)
+
+* Idealized regulated 5 V output used to show the assumed 2 A load condition.
+Breg REG 0 V=if(V(PROTECTED)>6,5,0)
+Rout REG VOUT 50m
+Cout1 VOUT 0 22u IC=0
+Cout2 VOUT 0 22u IC=0
+CoutHF VOUT 0 100n IC=0
+Rload VOUT 0 2.5
+
+* Run three cases: suppressed 58 V, illustrative 100 V, and severe 174 V.
+* The latter cases expose why a 600 W SMB TVS cannot be assumed adequate.
+.step param Vsurge list 58 100 174
+.tran 0 500m 0 10u
+
+.meas TRAN VPROT_MAX MAX V(PROTECTED)
+.meas TRAN ITVS_PEAK MAX -I(DTVS)
+.meas TRAN PTVS_PEAK MAX (-V(PROTECTED)*I(DTVS))
+.meas TRAN E_TVS INTEG (-V(PROTECTED)*I(DTVS)) FROM 10m TO 420m
+.meas TRAN IFUSE_PEAK MAX I(Rfuse)
+
+.options plotwinsize=0 reltol=0.002
+.end

@@ -1,0 +1,35 @@
+Reference,Value,MPN or purchase specification,Footprint,Notes
+J1,18-32V DC IN,1715721,BenchPower:Terminal_5.08_2P,
+F1,T2A / 125VDC,0454002.MR,BenchPower:Fuse_Littelfuse-NANO2-451_453,PDF F101; NANO2 454 body/land dimensions must be checked against selected manufacturer drawing
+CR1,SM8S33CA-Q,SM8S33CA-Q,BenchPower:Bourns_SM8S_DO218AB,PDF CR101; Bourns DO-218AB. Surge qualification remains unmeasured.
+C12,47u / 100V,47uF 100V radial; D10mm P5mm maximum,BenchPower:CP_Radial_D10.0mm_P5.00mm,PDF C101/C102; procure matching envelope and verify ESR/ripple rating
+L2,1uH,XAL7070-102MEC,BenchPower:L_Coilcraft_XAL7070-XXX,PDF L101; corrected 1uH ordering code
+R7,0R / 1W,"2512 0-ohm jumper, >=2A",BenchPower:R_2512_6332Metric,PDF R103=0 ohm; no deliberate RC damping. Validate input-filter interaction on bench.
+C10,47u / 100V,47uF 100V radial; D10mm P5mm maximum,BenchPower:CP_Radial_D10.0mm_P5.00mm,PDF C101/C102; procure matching envelope and verify ESR/ripple rating
+C1,10u / 100V,22201C106MAT2A,BenchPower:C_2220_5750Metric,PDF C103/C104; 2220 X7R; check DC-bias effective capacitance
+C3,10u / 100V,22201C106MAT2A,BenchPower:C_2220_5750Metric,PDF C103/C104; 2220 X7R; check DC-bias effective capacitance
+C2,100n / 100V,GCJ188R72A104KA01D,BenchPower:C_0603_1608Metric,
+U1,LM70880QRRXRQ1,LM70880QRRXRQ1,BenchPower:LM70880_RRX0029B,
+R11,1R,Generic 0402 1R 1%,BenchPower:R_0402_1005Metric,
+C8,47n / 25V,GRM155R71E473KA88D,BenchPower:C_0402_1005Metric,
+L1,3.3uH,XAL7070-332MEC,BenchPower:L_Coilcraft_XAL7070-XXX,"Dot to SW; 19.4A saturation at 25C, verify hot behavior"
+R4,5mR / 1W,WSL2512R0050FEA,BenchPower:R_2512_6332Metric,Kelvin sense at pads
+C9,47u / 10V,GRM32ER71A476KE15L,BenchPower:C_1210_3225Metric,"PDF C109 corrected: output-to-PGND, not output-to-FB; user delegated correction"
+C13,100n / 10V,1210 100nF X7R >=10V,BenchPower:C_1210_3225Metric,PDF C110
+C14,4.7u / 10V,1210 4.7uF X7R >=10V,BenchPower:C_1210_3225Metric,PDF C111
+C15,47u / 10V,GRM32ER71A476KE15L,BenchPower:C_1210_3225Metric,
+J2,5.1V OUT / target 5A,1715721,BenchPower:Terminal_5.08_2P,
+C4,4.7u / 16V,GRM21BR71C475KA73L,BenchPower:C_0805_2012Metric,
+C7,100n / 16V,C0402C104K4RACTU,BenchPower:C_0402_1005Metric,
+R2,29.4k / 1%,Generic 0402 29.4k 1%,BenchPower:R_0402_1005Metric,
+R3,54.9k / 1%,Generic 0402 54.9k 1%,BenchPower:R_0402_1005Metric,
+R1,100k / 1%,0402 100k 1%,BenchPower:R_0402_1005Metric,"PDF R106; selects internal compensation, TI Table 5-1"
+R5,54.9k / 0.1%,Generic 0402 54.9k 0.1%,BenchPower:R_0402_1005Metric,
+R6,10.2k / 0.1%,Generic 0402 10.2k 0.1%,BenchPower:R_0402_1005Metric,
+NT1,AGND-PGND,PCB copper net tie,BenchPower:NetTie-2_SMD_Pad0.5mm,
+TP1,VIN_IN,Exposed 1.5mm copper test pad,BenchPower:TestPoint_Pad_D1.5mm,
+TP2,VIN_FILTERED,Exposed 1.5mm copper test pad,BenchPower:TestPoint_Pad_D1.5mm,
+TP3,VOUT_5V1,Exposed 1.5mm copper test pad,BenchPower:TestPoint_Pad_D1.5mm,
+TP4,PGND,Exposed 1.5mm copper test pad,BenchPower:TestPoint_Pad_D1.5mm,
+C19,47u / 10V,GRM32ER71A476KE15L,BenchPower:C_1210_3225Metric,PDF C113; third 47uF output capacitor
+D2,STPS5H100B,STPS5H100B,BenchPower:STPS5H100B_DPAK,A=1 to fuse; K=2/tab to filter. Pin3 NC absent on DPAK diode.

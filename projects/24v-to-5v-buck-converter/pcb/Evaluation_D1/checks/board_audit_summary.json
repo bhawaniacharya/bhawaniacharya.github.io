@@ -1,0 +1,9 @@
+{
+  "checks": 185,
+  "passed": 185,
+  "failed": [],
+  "footprints": 47,
+  "tracks": 296,
+  "vias": 69,
+  "voltage_nominal": 5.105882352941177
+}

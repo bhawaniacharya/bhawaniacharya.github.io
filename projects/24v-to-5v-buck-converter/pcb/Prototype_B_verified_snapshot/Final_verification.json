@@ -1,0 +1,406 @@
+{
+  "scope": "Static CAD verification only; no powered hardware or measured stability/thermal/EMI validation",
+  "passed": 77,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "LM70880 pin 1: VIN_FILTERED",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 2: VIN_FILTERED",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 3: VIN_FILTERED",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 4: CBOOT",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 5: SW_BOOT",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 6: AGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 8: AGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 9: VIN_FILTERED",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 11: ISNS",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 12: VOUT_5V1",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 13: CONFIG",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 14: RT",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 15: COMP",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 16: FB",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 17: AGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 18: VDDA",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 19: VCC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 20: SW",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 21: SW",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 22: SW",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 23: PGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 24: PGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 25: PGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 26: PGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 27: VIN_FILTERED",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 28: VIN_FILTERED",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 29: VIN_FILTERED",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "LM70880 pin 30: PGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "U1.7 isolated NC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "U1.10 isolated NC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "D2.3 isolated NC",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Series diode A=1 at fused input, K=2/tab at protected rail",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "MOSFET and gate network removed",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Internal compensation 100k connection",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Quiet analog return membership",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Feedback divider has no 47uF capacitor",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "All output capacitors to output and PGND",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Kelvin current sense contract",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Bootstrap has 1R series and dedicated SW4 return",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Connectors have correct polarity",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Revised value L2",
+      "passed": true,
+      "details": "1uH"
+    },
+    {
+      "check": "Revised value L1",
+      "passed": true,
+      "details": "3.3uH"
+    },
+    {
+      "check": "Revised value C12",
+      "passed": true,
+      "details": "47u / 100V"
+    },
+    {
+      "check": "Revised value C10",
+      "passed": true,
+      "details": "47u / 100V"
+    },
+    {
+      "check": "Revised value C1",
+      "passed": true,
+      "details": "10u / 100V"
+    },
+    {
+      "check": "Revised value C3",
+      "passed": true,
+      "details": "10u / 100V"
+    },
+    {
+      "check": "Revised value C2",
+      "passed": true,
+      "details": "100n / 100V"
+    },
+    {
+      "check": "Revised value C4",
+      "passed": true,
+      "details": "4.7u / 16V"
+    },
+    {
+      "check": "Revised value C7",
+      "passed": true,
+      "details": "100n / 16V"
+    },
+    {
+      "check": "Revised value C8",
+      "passed": true,
+      "details": "47n / 25V"
+    },
+    {
+      "check": "Revised value C9",
+      "passed": true,
+      "details": "47u / 10V"
+    },
+    {
+      "check": "Revised value C13",
+      "passed": true,
+      "details": "100n / 10V"
+    },
+    {
+      "check": "Revised value C14",
+      "passed": true,
+      "details": "4.7u / 10V"
+    },
+    {
+      "check": "Revised value C15",
+      "passed": true,
+      "details": "47u / 10V"
+    },
+    {
+      "check": "Revised value C19",
+      "passed": true,
+      "details": "47u / 10V"
+    },
+    {
+      "check": "Revised value R7",
+      "passed": true,
+      "details": "0R / 1W"
+    },
+    {
+      "check": "Revised value R1",
+      "passed": true,
+      "details": "100k / 1%"
+    },
+    {
+      "check": "Revised value R2",
+      "passed": true,
+      "details": "29.4k / 1%"
+    },
+    {
+      "check": "Revised value R3",
+      "passed": true,
+      "details": "54.9k / 1%"
+    },
+    {
+      "check": "Revised value R5",
+      "passed": true,
+      "details": "54.9k / 0.1%"
+    },
+    {
+      "check": "Revised value R6",
+      "passed": true,
+      "details": "10.2k / 0.1%"
+    },
+    {
+      "check": "Revised value F1",
+      "passed": true,
+      "details": "T2A / 125VDC"
+    },
+    {
+      "check": "Revised value CR1",
+      "passed": true,
+      "details": "SM8S33CA-Q"
+    },
+    {
+      "check": "Revised value D2",
+      "passed": true,
+      "details": "STPS5H100B"
+    },
+    {
+      "check": "Every numbered physical pad matches schematic",
+      "passed": true,
+      "details": "[]"
+    },
+    {
+      "check": "Schematic/BOM/PCB MPN fields agree",
+      "passed": true,
+      "details": "[]"
+    },
+    {
+      "check": "DPAK physical pads A=1 K/tab=2 NC=3",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Four copper layers and continuous PGND reference on In1",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Only intended ground net tie",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Diode cathode copper area present",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Routing planner no failed connections",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "ERC no reported errors or warnings",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "DRC violations empty",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "DRC unconnected_items empty",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "DRC schematic_parity empty",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "Connected presentation preserves every named net and pin",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "check": "PCB file unchanged by schematic presentation edit",
+      "passed": true,
+      "details": ""
+    }
+  ],
+  "nominal_estimates_not_measurements": {
+    "output_voltage_nominal_V": 5.105882352941177,
+    "switching_frequency_nominal_Hz": 396275.01486031304,
+    "input_ceramic_nominal_uF": 20.1,
+    "post_filter_bulk_nominal_uF": 47,
+    "output_capacitance_nominal_uF": 145.79999999999998,
+    "input_current_at_18V_5A_90pct_eff_A": 1.5759259259259262,
+    "diode_loss_model_1p65A_W": 0.8959499999999999
+  },
+  "sha256": {
+    "Power_Module_Prototype_B.kicad_sch": "9e4e544e9799dd486f9b862769f9c3ac7ca5eed5c2154924f037276670eb927a",
+    "Power_Module_Prototype_B.kicad_pcb": "28819e80629e0bb8a3c2e6fec15cb614deefbbd893e4bfeaa7cbfa543c6ce669",
+    "BOM.csv": "5bec7cd2d6fa142ba95b2459d5e8f16d0648d21f87120b3371b5b3afff59fcba"
+  }
+}

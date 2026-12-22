@@ -1,0 +1,186 @@
+Check,Result,Evidence
+Schematic components all present,PASS,43 electrical components
+C101 footprint identity,PASS,CANHat_RevC:CP_Radial_D10.0mm_P5.00mm
+C101.1 pad net,PASS,/VIN_PROTECTED
+C101.2 pad net,PASS,GND
+C102 footprint identity,PASS,CANHat_RevC:CP_Radial_D10.0mm_P5.00mm
+C102.1 pad net,PASS,Net-(C102-Pad1)
+C102.2 pad net,PASS,GND
+C103 footprint identity,PASS,CANHat_RevC:C_2220_5750Metric
+C103.1 pad net,PASS,/VIN_BUCK
+C103.2 pad net,PASS,GND
+C104 footprint identity,PASS,CANHat_RevC:C_2220_5750Metric
+C104.1 pad net,PASS,/VIN_BUCK
+C104.2 pad net,PASS,GND
+C105 footprint identity,PASS,CANHat_RevC:C_0603_1608Metric
+C105.1 pad net,PASS,/VIN_BUCK
+C105.2 pad net,PASS,GND
+C106 footprint identity,PASS,CANHat_RevC:C_0805_2012Metric
+C106.1 pad net,PASS,/VCC
+C106.2 pad net,PASS,GND
+C107 footprint identity,PASS,CANHat_RevC:C_0603_1608Metric
+C107.1 pad net,PASS,/VDDA
+C107.2 pad net,PASS,AGND
+C108 footprint identity,PASS,CANHat_RevC:C_0603_1608Metric
+C108.1 pad net,PASS,Net-(C108-Pad1)
+C108.2 pad net,PASS,/SW_BOOT
+C109 footprint identity,PASS,CANHat_RevC:C_1210_3225Metric
+C109.1 pad net,PASS,/+5V_SYS
+C109.2 pad net,PASS,GND
+C110 footprint identity,PASS,CANHat_RevC:C_0603_1608Metric
+C110.1 pad net,PASS,/+5V_SYS
+C110.2 pad net,PASS,GND
+C111 footprint identity,PASS,CANHat_RevC:C_1210_3225Metric
+C111.1 pad net,PASS,/+5V_SYS
+C111.2 pad net,PASS,GND
+C112 footprint identity,PASS,CANHat_RevC:C_1210_3225Metric
+C112.1 pad net,PASS,/+5V_SYS
+C112.2 pad net,PASS,GND
+C113 footprint identity,PASS,CANHat_RevC:C_1210_3225Metric
+C113.1 pad net,PASS,/+5V_SYS
+C113.2 pad net,PASS,GND
+CR101 footprint identity,PASS,CANHat_RevC:Bourns_SM8S_DO218AB
+CR101.1 pad net,PASS,/VIN_FUSED
+CR101.2 pad net,PASS,GND
+D101 footprint identity,PASS,CANHat_RevC:D_SOD-123
+D101.1 pad net,PASS,Net-(D101-K)
+D101.2 pad net,PASS,Net-(D101-A)
+D102 footprint identity,PASS,CANHat_RevC:TO-277A_Vishay_1_2_K
+D102.1 pad net,PASS,/VIN_FUSED
+D102.2 pad net,PASS,/VIN_FUSED
+D102.K pad net,PASS,Net-(D102-PadK)
+F101 footprint identity,PASS,CANHat_RevC:Fuse_Littelfuse-NANO2-451_453
+F101.1 pad net,PASS,/VIN
+F101.2 pad net,PASS,/VIN_FUSED
+J101 footprint identity,PASS,"CANHat_RevC:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+J101.1 pad net,PASS,/VIN
+J101.2 pad net,PASS,GND
+J102 footprint identity,PASS,"CANHat_RevC:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+J102.1 pad net,PASS,/+5V_SYS
+J102.2 pad net,PASS,GND
+L101 footprint identity,PASS,CANHat_RevC:L_Coilcraft_XAL7070-XXX
+L101.1 pad net,PASS,/VIN_PROTECTED
+L101.2 pad net,PASS,/VIN_BUCK
+L102 footprint identity,PASS,CANHat_RevC:L_Coilcraft_XAL7070-XXX
+L102.1 pad net,PASS,/SW
+L102.2 pad net,PASS,Net-(U101-ISNS+)
+NT101 footprint identity,PASS,CANHat_RevC:NetTie-2_SMD_Pad0.5mm
+NT101.1 pad net,PASS,AGND
+NT101.2 pad net,PASS,GND
+Q101 footprint identity,PASS,CANHat_RevC:SQJ479EP
+Q101.1 pad net,PASS,Net-(D101-K)
+Q101.2 pad net,PASS,Net-(D101-K)
+Q101.3 pad net,PASS,Net-(D101-K)
+Q101.4 pad net,PASS,Net-(D101-A)
+Q101.D pad net,PASS,/VIN_FUSED
+R101 footprint identity,PASS,CANHat_RevC:R_1206_3216Metric
+R101.1 pad net,PASS,Net-(D101-A)
+R101.2 pad net,PASS,GND
+R102 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R102.1 pad net,PASS,Net-(D101-K)
+R102.2 pad net,PASS,Net-(D101-A)
+R103 footprint identity,PASS,CANHat_RevC:R_2512_6332Metric
+R103.1 pad net,PASS,/VIN_BUCK
+R103.2 pad net,PASS,Net-(C102-Pad1)
+R104 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R104.1 pad net,PASS,/VIN_BUCK
+R104.2 pad net,PASS,Net-(U101-EN_UVLO)
+R105 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R105.1 pad net,PASS,AGND
+R105.2 pad net,PASS,Net-(U101-PFM_SYNCIN)
+R106 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R106.1 pad net,PASS,/VDDA
+R106.2 pad net,PASS,Net-(U101-EXTCOMP)
+R107 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R107.1 pad net,PASS,AGND
+R107.2 pad net,PASS,Net-(U101-CONFIG)
+R108 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R108.1 pad net,PASS,AGND
+R108.2 pad net,PASS,Net-(U101-RT)
+R109 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R109.1 pad net,PASS,Net-(U101-BIAS)
+R109.2 pad net,PASS,AGND
+R110 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R110.1 pad net,PASS,Net-(U101-CBOOT)
+R110.2 pad net,PASS,Net-(C108-Pad1)
+R111 footprint identity,PASS,CANHat_RevC:R_2512_6332Metric
+R111.1 pad net,PASS,Net-(U101-ISNS+)
+R111.2 pad net,PASS,/+5V_SYS
+R112 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R112.1 pad net,PASS,/+5V_SYS
+R112.2 pad net,PASS,/FB
+R113 footprint identity,PASS,CANHat_RevC:R_0603_1608Metric
+R113.1 pad net,PASS,/FB
+R113.2 pad net,PASS,AGND
+R114 footprint identity,PASS,CANHat_RevC:R_2512_6332Metric
+R114.1 pad net,PASS,Net-(D101-K)
+R114.2 pad net,PASS,/VIN_PROTECTED
+R115 footprint identity,PASS,CANHat_RevC:R_2512_6332Metric
+R115.1 pad net,PASS,Net-(D102-PadK)
+R115.2 pad net,PASS,/VIN_PROTECTED
+TP1 footprint identity,PASS,CANHat_RevC:TestPoint_Pad_D2.0mm
+TP1.1 pad net,PASS,/VIN_FUSED
+TP2 footprint identity,PASS,CANHat_RevC:TestPoint_Pad_D2.0mm
+TP2.1 pad net,PASS,/VIN_BUCK
+TP3 footprint identity,PASS,CANHat_RevC:TestPoint_Pad_D2.0mm
+TP3.1 pad net,PASS,/+5V_SYS
+TP4 footprint identity,PASS,CANHat_RevC:TestPoint_Pad_D2.0mm
+TP4.1 pad net,PASS,GND
+U101 footprint identity,PASS,CANHat_RevC:LM70880_RRX0029B
+U101.1 pad net,PASS,/VIN_BUCK
+U101.1 pad net,PASS,/VIN_BUCK
+U101.2 pad net,PASS,/VIN_BUCK
+U101.3 pad net,PASS,/VIN_BUCK
+U101.4 pad net,PASS,Net-(U101-CBOOT)
+U101.5 pad net,PASS,/SW_BOOT
+U101.6 pad net,PASS,Net-(U101-BIAS)
+U101.7 pad net,PASS,unconnected-(U101-PG_SYNCOUT-Pad7)
+U101.8 pad net,PASS,Net-(U101-PFM_SYNCIN)
+U101.9 pad net,PASS,Net-(U101-EN_UVLO)
+U101.10 pad net,PASS,unconnected-(U101-NC-Pad10)
+U101.11 pad net,PASS,Net-(U101-ISNS+)
+U101.12 pad net,PASS,/+5V_SYS
+U101.13 pad net,PASS,Net-(U101-CONFIG)
+U101.14 pad net,PASS,Net-(U101-RT)
+U101.15 pad net,PASS,Net-(U101-EXTCOMP)
+U101.16 pad net,PASS,/FB
+U101.17 pad net,PASS,AGND
+U101.18 pad net,PASS,/VDDA
+U101.19 pad net,PASS,/VCC
+U101.20 pad net,PASS,/SW
+U101.20 pad net,PASS,/SW
+U101.21 pad net,PASS,/SW
+U101.22 pad net,PASS,/SW
+U101.23 pad net,PASS,GND
+U101.24 pad net,PASS,GND
+U101.25 pad net,PASS,GND
+U101.26 pad net,PASS,GND
+U101.27 pad net,PASS,/VIN_BUCK
+U101.28 pad net,PASS,/VIN_BUCK
+U101.29 pad net,PASS,/VIN_BUCK
+U101.30 pad net,PASS,GND
+Four copper layers,PASS,4
+Board width/height,PASS,80 x 55 mm nominal
+MOS default link fitted,PASS,R114 fit
+Diode link DNP,PASS,R115 do not populate
+Two selector outputs common,PASS,VIN_PROTECTED
+Selector inputs distinct,PASS,"('Net-(D101-K)', 'Net-(D102-PadK)')"
+Diode anodes tied,PASS,/VIN_FUSED
+Diode cathode to its selector,PASS,Net-(D102-PadK)
+Damping capacitor in series with R103,PASS,R103 installed 0 ohm; ESR unqualified
+SW4 bootstrap local,PASS,/SW_BOOT
+Three SW power pins common,PASS,/SW
+All VIN pins common,PASS,/VIN_BUCK
+PGND pads on main GND,PASS,GND
+AGND ties once via NT101,PASS,One intentional copper net tie
+Kelvin positive sense shunt input,PASS,Net-(U101-ISNS+)
+Kelvin negative sense shunt output,PASS,/+5V_SYS
+Output capacitor bank,PASS,4 x 47 uF plus 100 nF
+Feedback tap and quiet return,PASS,54.9k / 10.2k -> 5.105882 V nominal
+Forced PWM,PASS,R105 0 ohm to AGND
+Internal compensation pullup,PASS,100k to VDDA
+GND reference plane on In1,PASS,Layer 2 GND zone
+Thermal via-in-pad holes specified,PASS,12 filled/capped 0.2 mm drill vias
+No DRC exclusions,PASS,[]
+Native DRC,PASS,0 violations / 0 unrouted / 0 parity issues
+Native ERC,PASS,0 violations

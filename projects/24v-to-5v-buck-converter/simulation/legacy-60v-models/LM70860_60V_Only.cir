@@ -1,0 +1,50 @@
+* LM70860-Q1 power-module screening simulation -- INPUT LIMITED TO 60 V ONLY
+* Based on IMG_9789.HEIC. This uses an ideal PWM power stage, not TI's IC model.
+
+.param Fsw=400k
+.param Tsw={1/Fsw}
+
+* Vehicle input: 24 V nominal, 60 V plateau from 20 ms to 120 ms, then 24 V.
+Vbat BAT 0 PWL(0 0 1m 24 20m 24 20.02m 60 120m 60 120.02m 24 160m 24)
+
+* Fuse, harness and reverse-polarity MOSFET conduction approximation.
+Rsource BAT FUSE_IN 500m
+Rfuse FUSE_IN RP_IN 50m
+Rreverse RP_IN TVS_IN 20m
+
+* SMBJ36A-Q first-order electrical approximation.
+DTVS 0 TVS_IN SMBJ36A_APPROX
+.model SMBJ36A_APPROX D(BV=40 IBV=1m RS=1.74 N=1 CJO=1n)
+
+* Input filter from the handwritten module.
+Rbulk TVS_IN BULK 80m
+Cbulk BULK 0 100u
+RinCer TVS_IN CIN 10m
+Cin CIN 0 9.4u
+Chf TVS_IN 0 100n
+
+* Ideal synchronous PWM representation of the LM70860-Q1 power stage.
+* Duty ratio follows 5 V / VIN and is limited to a practical range.
+BgateH GH 0 V=if((time-floor(time/Tsw)*Tsw)<limit(5/max(V(TVS_IN),5),0.02,0.95)*Tsw,5,0)
+BgateL GL 0 V=if(V(GH)<2.5,5,0)
+Shigh TVS_IN SW GH 0 SWMOD
+Slow SW 0 GL 0 SWMOD
+.model SWMOD SW(Ron=12m Roff=100Meg Vt=2.5 Vh=0.1)
+
+* Handwritten output network: 22 uH, 2 x 22 uF and 100 nF.
+Lout SW VOUT 22u Rser=35m
+Cout1 VOUT 0 22u Rser=5m
+Cout2 VOUT 0 22u Rser=5m
+CoutHF VOUT 0 100n Rser=10m
+Rload VOUT 0 2.5
+
+.tran 0 160m 0 100n startup
+.meas TRAN VBAT_MAX MAX V(BAT)
+.meas TRAN VPROTECTED_MAX MAX V(TVS_IN)
+.meas TRAN VOUT_MAX MAX V(VOUT) FROM 5m TO 160m
+.meas TRAN VOUT_MIN MIN V(VOUT) FROM 5m TO 160m
+.meas TRAN IL_PEAK MAX I(Lout)
+.meas TRAN ITVS_PEAK MAX -I(DTVS)
+.meas TRAN E_TVS INTEG (-V(TVS_IN)*I(DTVS)) FROM 20m TO 125m
+.options plotwinsize=0 reltol=0.003
+.end

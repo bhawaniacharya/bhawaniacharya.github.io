@@ -22,3 +22,7 @@
 - `tests/`
 
 Edit `index.html` to update the public project page.
+
+## Recovered materials
+
+Project folders are prepared. No matching user-authored firmware, HDL sources or laboratory files were located in the accessible project files and conversations.

@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "CANHat_RevC") (type "KiCad") (uri "${KIPRJMOD}/libraries/CANHat_RevC.kicad_sym") (options "") (descr "Project-local verified pin mappings")))

@@ -1,0 +1,13 @@
+X_mm,Y_mm,drill_mm,diameter_mm,net,process
+44.899999,27.45,0.2,0.5,/VIN_BUCK,Filled and copper capped; planarized; ENIG
+44.899999,28.357999,0.2,0.5,/VIN_BUCK,Filled and copper capped; planarized; ENIG
+45.166001,29.266001,0.2,0.5,/VIN_BUCK,Filled and copper capped; planarized; ENIG
+46.125,27.45,0.2,0.5,/VIN_BUCK,Filled and copper capped; planarized; ENIG
+46.125,28.357999,0.2,0.5,/VIN_BUCK,Filled and copper capped; planarized; ENIG
+46.125,29.266001,0.2,0.5,/VIN_BUCK,Filled and copper capped; planarized; ENIG
+45.724999,30.766,0.2,0.5,GND,Filled and copper capped; planarized; ENIG
+45.724999,31.849999,0.2,0.5,GND,Filled and copper capped; planarized; ENIG
+47.037,30.766,0.2,0.5,GND,Filled and copper capped; planarized; ENIG
+47.037,31.849999,0.2,0.5,GND,Filled and copper capped; planarized; ENIG
+48.35,30.766,0.2,0.5,GND,Filled and copper capped; planarized; ENIG
+48.35,31.849999,0.2,0.5,GND,Filled and copper capped; planarized; ENIG

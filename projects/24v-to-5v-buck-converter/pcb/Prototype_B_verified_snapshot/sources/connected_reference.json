@@ -1,0 +1,329 @@
+{
+  "nets": {
+    "AGND": [
+      "C7.2",
+      "NT1.1",
+      "R2.1",
+      "R3.1",
+      "R6.1",
+      "U1.17",
+      "U1.6",
+      "U1.8"
+    ],
+    "BOOT_R": [
+      "C8.1",
+      "R11.2"
+    ],
+    "CBOOT": [
+      "R11.1",
+      "U1.4"
+    ],
+    "COMP": [
+      "R1.2",
+      "U1.15"
+    ],
+    "CONFIG": [
+      "R2.2",
+      "U1.13"
+    ],
+    "DAMP": [
+      "C10.1",
+      "R7.1"
+    ],
+    "FB": [
+      "R5.1",
+      "R6.2",
+      "U1.16"
+    ],
+    "ISNS": [
+      "L1.2",
+      "R4.1",
+      "U1.11"
+    ],
+    "PGND": [
+      "C1.2",
+      "C10.2",
+      "C12.2",
+      "C13.2",
+      "C14.2",
+      "C15.2",
+      "C19.2",
+      "C2.2",
+      "C3.2",
+      "C4.2",
+      "C9.2",
+      "CR1.2",
+      "J1.2",
+      "J2.2",
+      "NT1.2",
+      "TP4.1",
+      "U1.23",
+      "U1.24",
+      "U1.25",
+      "U1.26",
+      "U1.30"
+    ],
+    "RT": [
+      "R3.2",
+      "U1.14"
+    ],
+    "SW": [
+      "L1.1",
+      "U1.20",
+      "U1.21",
+      "U1.22"
+    ],
+    "SW_BOOT": [
+      "C8.2",
+      "U1.5"
+    ],
+    "VCC": [
+      "C4.1",
+      "U1.19"
+    ],
+    "VDDA": [
+      "C7.1",
+      "R1.1",
+      "U1.18"
+    ],
+    "VIN_FILTERED": [
+      "C1.1",
+      "C2.1",
+      "C3.1",
+      "L2.2",
+      "R7.2",
+      "TP2.1",
+      "U1.1",
+      "U1.2",
+      "U1.27",
+      "U1.28",
+      "U1.29",
+      "U1.3",
+      "U1.9"
+    ],
+    "VIN_FUSED": [
+      "CR1.1",
+      "D2.1",
+      "F1.2"
+    ],
+    "VIN_IN": [
+      "F1.1",
+      "J1.1",
+      "TP1.1"
+    ],
+    "VIN_PROTECTED": [
+      "C12.1",
+      "D2.2",
+      "L2.1"
+    ],
+    "VOUT_5V1": [
+      "C13.1",
+      "C14.1",
+      "C15.1",
+      "C19.1",
+      "C9.1",
+      "J2.1",
+      "R4.2",
+      "R5.2",
+      "TP3.1",
+      "U1.12"
+    ],
+    "unconnected-(D2-NC-Pad3)": [
+      "D2.3"
+    ],
+    "unconnected-(U1-NC-Pad10)": [
+      "U1.10"
+    ],
+    "unconnected-(U1-PG_SYNCOUT-Pad7)": [
+      "U1.7"
+    ]
+  },
+  "pcb_sha256": "28819e80629e0bb8a3c2e6fec15cb614deefbbd893e4bfeaa7cbfa543c6ce669",
+  "symbol_attributes": {
+    "J1": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "F1": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "CR1": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C12": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "L2": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "R7": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C10": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C1": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C3": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C2": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "U1": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "R11": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C8": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "L1": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "R4": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C9": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C13": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C14": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C15": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "J2": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C4": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "C7": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "R2": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "R3": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "R1": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "R5": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "R6": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "NT1": {
+      "in_bom": "no",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "TP1": {
+      "in_bom": "no",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "TP2": {
+      "in_bom": "no",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "TP3": {
+      "in_bom": "no",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "TP4": {
+      "in_bom": "no",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "#FLG01": {
+      "in_bom": "no",
+      "on_board": "no",
+      "dnp": "no"
+    },
+    "#FLG02": {
+      "in_bom": "no",
+      "on_board": "no",
+      "dnp": "no"
+    },
+    "#FLG03": {
+      "in_bom": "no",
+      "on_board": "no",
+      "dnp": "no"
+    },
+    "C19": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    },
+    "D2": {
+      "in_bom": "yes",
+      "on_board": "yes",
+      "dnp": "no"
+    }
+  }
+}
