@@ -14,17 +14,14 @@
   <main class="detail shell">
     <a class="back-link" href="../../index.html#projects">← All projects</a>
     <div class="detail-header">
-      <p class="eyebrow">Computer vision</p>
+      <p class="eyebrow">Computer vision · Prototype</p>
       <h1>Camera-based screw presence inspection</h1>
-      <p class="tools">Python · OpenCV · ArUco · NumPy</p>
-      <!-- Add a real project photo or render here, using the images/ folder. -->
+      <p class="tools">Python · OpenCV · ArUco · NumPy · Perspective transformation</p>
     </div>
+    
+    <div class="evidence-gallery"><figure class="evidence-figure "><a href="images/Screenshot%202026-06-16%20at%2019.26.04.png"><img src="images/Screenshot%202026-06-16%20at%2019.26.04.png" alt="Inspection output with detected holes and presence indicators" loading="lazy"></a><figcaption>Inspection output with detected holes and presence indicators</figcaption></figure><figure class="evidence-figure "><a href="images/Screenshot%202026-06-16%20at%2018.42.19.png"><img src="images/Screenshot%202026-06-16%20at%2018.42.19.png" alt="Earlier camera inspection prototype and marker detection" loading="lazy"></a><figcaption>Earlier camera inspection prototype and marker detection</figcaption></figure></div>
     <div class="detail-grid">
-      <section class="detail-section full"><h2>Overview</h2><p>Add the project objective, context and your role.</p></section>
-      <section class="detail-section"><h2>Design</h2><p>Add the system design and engineering decisions.</p></section>
-      <section class="detail-section"><h2>Implementation</h2><p>Add the code, hardware, simulation or laboratory setup.</p></section>
-      <section class="detail-section"><h2>Testing &amp; results</h2><p>Add your measurements, observations or test results.</p></section>
-      <section class="detail-section"><h2>Project files</h2><p><a class="back-link" href="README.md">Open project material inventory ↗</a></p></section>
+      <section class="detail-section full"><h2>Overview</h2><p>Developed a camera-based inspection prototype that detects circular screw locations and indicates whether each screw is present. The ArUco marker defines a reference coordinate system so observed positions can be expressed relative to the marker.</p></section><section class="detail-section"><h2>Detection flow</h2><p>The Python application acquires live camera frames, converts them to grayscale and detects ArUco markers. It smooths marker corners and calculates a perspective transform. OpenCV Hough-circle detection identifies candidate screw holes.</p></section><section class="detail-section"><h2>Classification</h2><p>A center region and surrounding ring are compared using average grayscale intensity. The recovered algorithm applies an intensity difference threshold and draws green OK or red MISSING indicators together with marker-relative coordinates.</p></section><section class="detail-section full"><h2>Testing & results</h2><p>The original screenshots document operation of the inspection prototype. The recovered Python file passes a syntax check. A current camera test, detection accuracy benchmark and controlled lighting evaluation remain open.</p></section><section class="detail-section full"><h2>Project files</h2><ul class="file-links"><li><a href="src/screw_inspection.py">Python inspection source <span aria-hidden="true">↗</span></a></li><li><a href="docs/task2_image.pdf">Original project task (PDF) <span aria-hidden="true">↗</span></a></li><li><a href="README.md">Project material inventory <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/bhawaniacharya/bhawaniacharya.github.io/tree/main/projects/vision-inspection">Browse project folder on GitHub <span aria-hidden="true">↗</span></a></li></ul></section>
     </div>
   </main>
   <footer class="site-footer shell"><span>Bhawani Prasad Acharya</span><a href="../../index.html#projects">All projects ↗</a></footer>
