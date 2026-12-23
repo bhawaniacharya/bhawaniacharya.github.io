@@ -1,33 +1,41 @@
 # Temperature-controlled PWM fan system
 
-## Overview
+A temperature-controlled fan system I built with a Raspberry Pi Pico for my Projektarbeit at Ravensburg-Weingarten University of Applied Sciences (RWU), under Prof. Dr.-Ing. Lothar Berger.
 
-<!-- Add your project description and role. -->
+The Pico reads temperature and humidity from a DHT22 sensor, picks one of five fan commands (0, 25, 50, 75 or 100%) from temperature thresholds with hysteresis, drives a 12 V four-wire fan through an open-drain MOSFET interface at 25 kHz, measures the fan speed from its tachometer output, and shows temperature, humidity, fan command and RPM on a 16x2 I2C LCD. Three LEDs show the operating state. If the sensor cannot be read, the program goes to 100% fan command, lights the red LED and shows an error. A DEMO mode (GP22) steps through the five fan levels every 10 seconds.
 
-## Design and implementation
+I checked the control logic first in the Wokwi simulator, then built and tested it on a breadboard.
 
-<!-- Add technical details and design decisions. -->
+## What I measured
 
-## Testing and results
+Highest recorded speed: **2,700 RPM at 100% PWM, 295 mA**. PWM frequency approximately 25 kHz at the 25%, 50% and 75% command points.
 
-<!-- Add your actual test results. -->
+| PWM command | Speed (RPM) | Supply current (mA) |
+|---|---|---|
+| 0% | 0 | 10 |
+| 25% | 540 | 20 |
+| 50% | 1,200 | 43 |
+| 75% | 1,890 | 95 |
+| 100% | 2,700 | 295 |
+
+Temperature and speed accuracy were not independently calibrated. I say that in the report too, because it is true.
+
+## What I am not claiming
+
+The KiCad schematic and PCB layout are done, but the board has not been manufactured, assembled or electrically tested. The DHT22 and the RPM reading have no calibrated reference measurement. The prototype ran overnight without an observed reset, but that was an observation, not a logged reliability test.
 
 ## Project files
 
-- `firmware/`
-- `hardware/`
-- `images/`
-- `docs/`
-- `tests/`
+- `docs/Temperature_Controlled_PWM_Fan_System.pdf` - the project report, 13 pages, written by me in first person. This replaces the original 45-page university report.
+- `firmware/main.py` - the complete MicroPython firmware I ran on the Pico (227 lines).
+- `hardware/kicad-draft/` - KiCad schematic and project. The PCB file in the repo is an empty shell; the layout image is in the report.
+- `images/breadboard-prototype.jpg` - the breadboard with the Pico, LEDs and LCD showing "Hochschule RWU / Project Work".
+- `images/testing-desk-photo.jpg` - the real prototype on my desk during testing. The LCD reads T:26.1, H:53.0%, P:80%, R:750, a snapshot from a test run, not one of the five measured operating points.
+- `images/pcb-design-render.jpg` - the proposed PCB design rendered in KiCad.
+- `images/pwm-50-percent.png` - oscilloscope capture at approximately 50% duty cycle.
+- `images/component-development/` - component and early development photos.
+- `tests/oscilloscope/` - laboratory photos and an oscilloscope recording.
 
-Edit `index.html` to update the public project page.
+## What I learned
 
-## Recovered materials
-
-- `docs/Temperature_Controlled_PWM_Fan_System.pdf` - the original co-authored university project report, including measurements, schematic, PCB layout image and firmware extracts.
-- `hardware/kicad-draft/` - the locally retained KiCad schematic and project; the local PCB file is an empty shell. The report contains the PCB layout image.
-- `images/breadboard-prototype.jpg`, `images/pcb-design-render.jpg`, `images/pwm-50-percent.png` - original images extracted from the project report.
-- `images/component-development/` - component and early development photos recovered from the project conversations.
-- `tests/oscilloscope/` - laboratory photos and recording recovered from the project conversation.
-
-The report refers to a separate `main.py`; a complete copy of that firmware was not located in the accessible files.
+Check the logic in simulation before wiring anything. Check the physical setting (LCD contrast, sensor timing, common ground) before rewriting working code. And record what you actually measured, including the limits, instead of polishing the numbers.
