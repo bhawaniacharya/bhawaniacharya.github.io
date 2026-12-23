@@ -28,7 +28,7 @@ The KiCad schematic and PCB layout are done, but the board has not been manufact
 
 - `docs/Temperature_Controlled_PWM_Fan_System.pdf` - the project report, 15 pages, written in a professional academic style. This replaces the original 45-page university report.
 - `firmware/main.py` - the complete MicroPython firmware I ran on the Pico (227 lines).
-- `hardware/kicad-draft/` - KiCad schematic and project. The PCB file in the repo is an empty shell; the layout image is in the report.
+- `hardware/kicad-draft/` - KiCad schematic and project (`schematic.png` is the schematic as an image, readable without KiCad). The PCB file in the repo is an empty shell; the layout image is in the report.
 - `images/breadboard-prototype.jpg` - the breadboard with the Pico, LEDs and LCD showing "Hochschule RWU / Project Work".
 - `images/testing-desk-photo.jpg` - the real prototype on my desk during testing. The LCD reads T:26.1, H:53.0%, P:80%, R:750, a snapshot from a test run, not one of the five measured operating points.
 - `images/pcb-design-render.jpg` - the proposed PCB design rendered in KiCad.
