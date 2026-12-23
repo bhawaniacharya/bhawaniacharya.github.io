@@ -1,43 +1,45 @@
-# Robotics Project: KUKA Industrial Robot and Colour-Based Ball Sorting
+# Robotics Project: KUKA robot and colour-based ball sorting
 
-**Author:** Bhawani Prasad Acharya
-**Course:** Robotics, Ravensburg-Weingarten University of Applied Sciences (RWU)
-**Date:** April - July 2025
+**Bhawani Prasad Acharya**
+B.Eng. E-Mobility and Green Energy, Ravensburg-Weingarten University of Applied Sciences (RWU)
+April - July 2025
 
-## Project overview
+Portfolio: https://bhawaniacharya.github.io/projects/kuka-robotics/
+LinkedIn: https://www.linkedin.com/in/bhawani-prasad-acharya/
 
-A KUKA industrial robot sorts coloured balls into matching pallets. The project was built in four tasks:
+## What I built
 
-1. **Task 1: Teaching the tool and the base.** The tool was taught with the 4-point method (accuracy 2.36 mm) and the base by moving along the edges of the workpiece. The robot then followed the outline of the base, using PTP for travel to and from home, LIN for the path itself and CIRC for the rounded section. After the base was moved, it was re-taught and the same program was reused.
-2. **Task 2: Drawing in KUKA.Sim.** Simple movements were taught in simulation, and the gripper was used as a drawing tool to draw a rectangle and the "House of Santa Claus" (eight connected lines). Digital inputs, red to start, green for the rectangle, blue for the house, with loops and conditional logic selected the shape.
-3. **Task 3: Ball sorting in simulation (KUKA.Sim).** A sorting program was created from the `rwuBallTeach` framework: pick a ball from the feeder, check its colour at the sensor, place it on the matching pallet, and repeat until all balls are sorted. The program checks pallet space and ball presence first, and halts on an unknown colour. Testing showed PTP was not precise enough for placement, so the final approach was changed to LIN, and a placement verification loop was added.
-4. **Task 4: Ball sorting on the real robot.** The Task 3 program (`.src` / `.dat`) was loaded onto the real KUKA robot controller via USB, with digital inputs IN 9 (red), IN 10 (green), IN 11 (blue) and IN 12 (ball available). In the test run, 18 balls were sorted and 17 of them were placed correctly (94.4%). One yellow ball was identified as a pink ball and was placed on the wrong pallet, most likely because of sensor calibration and lighting in the cell.
+I programmed a KUKA industrial robot to sort coloured balls into matching pallets. The work was split into four tasks, and each one needed something from the task before it.
 
-## Tools
+1. **Task 1: Teaching the tool and the base.** I taught the tool with the 4-point method and got 2.36 mm accuracy. Then I taught the workpiece base along its edges and programmed a path around it: PTP to travel to and from home, LIN along the straight edges, CIRC for the round section. When the base was moved, I re-taught it and the same program worked again.
+2. **Task 2: Drawing in KUKA.Sim.** I used the gripper as a drawing tool and drew a rectangle and the House of Santa Claus, which is eight connected lines without lifting the pen. The buttons selected the figure: red to start, green for the rectangle, blue for the house.
+3. **Task 3: Ball sorting in KUKA.Sim.** I built the sorting program from the `rwuBallTeach` framework we were given. My program checks the pallet space and whether a ball is in the feeder, picks the ball, holds it in front of the colour sensor, and places it on the matching pallet. My first version used PTP for the placing movement and the placement was not accurate. The professor and the laboratory assistant helped me see the problem. I changed the approach and placing movements to LIN.
+4. **Task 4: Ball sorting on the real robot.** I adjusted the inputs for the real cell, IN 9, IN 10 and IN 11 for the colour signals and IN 12 for ball available, and the supervisor loaded my .src and .dat files onto the controller. In the test run we sorted 18 balls and 17 went to the correct pallet, so 94.4%. One yellow ball was identified as pink and went to the wrong pallet. I cannot prove the exact cause. My best explanation is the sensor reading, because a colour sensor measures reflected light and the light and ball position in the cell can shift the result.
 
-- KUKA industrial robot in an enclosed work cell, with gripper, ball feeder, colour sensor and red, green and blue pallets
-- KUKA.Sim 4.0 for simulation, 3D visualisation and testing
-- KRL (KUKA Robot Language): PTP, LIN and CIRC movements, `WAIT FOR`, `IF / ELSEIF`, `WHILE`, `rwuGripperClose()` / `rwuGripperOpen()`, `rwuPalette`
+## What was provided, and what was mine
 
-## Files in this folder
+Provided: the robot cell, the `rwuBallTeach` framework with its predefined points, and helper functions such as `rwuGripperClose()` and `rwuPalette`.
+
+Mine: the tool and base teaching, the drawing programs, the sorting cycle and its checks, the choice of motion type for each movement, the testing in simulation, and preparing the program for the real robot. Where I had help, I say so in the report.
+
+## Tools I used
+
+- KUKA industrial robot in an enclosed cell, with gripper, ball feeder, colour sensor and pallets
+- KUKA.Sim for simulation and testing
+- KRL, the KUKA Robot Language: PTP, LIN and CIRC movements, `WAIT FOR`, `IF / ELSEIF`, `WHILE` loops and digital inputs
+
+## Files
 
 | Path | What it is |
 |---|---|
-| `index.html` | Project page for the portfolio site |
-| `docs/Robotics_Project_Bhawani_Prasad_Acharya.pdf` | Full project report (14 pages, starts at page 1) |
-| `images/cover-hero.jpg` | Real robot presenting a ball to the colour sensor |
-| `images/task1-*.jpg`, `images/task1-workpiece-points.png` | Task 1: tool teaching, workpiece points, accuracy and program |
-| `images/task2-*.jpg` | Task 2: simulation cell and KRL code |
-| `images/task3-simulation.jpg`, `images/fig-code-a.jpg`, `images/fig-code-b.jpg` | Task 3: sorting simulation and code |
-| `images/task4-real-robot.jpg`, `images/task4-sorting-result.jpg` | Task 4: real robot and sorting result |
+| `index.html` | My project page for the portfolio site |
+| `docs/Robotics_Project_Bhawani_Prasad_Acharya.pdf` | Full report, 14 pages |
+| `images/` | Photos from the four tasks: teaching, simulation, code and the real robot |
 
-## How to view
-
-- Read the full report: [`docs/Robotics_Project_Bhawani_Prasad_Acharya.pdf`](docs/Robotics_Project_Bhawani_Prasad_Acharya.pdf)
-- Portfolio page: `https://bhawaniacharya.github.io/projects/kuka-robotics/`
+The full KRL .src and .dat files are not included here. The report shows the structure of my programs and says so openly, instead of presenting screenshots as readable code.
 
 ## What I learned
 
-- Choose the movement for the job: PTP for travel, LIN for a precise, repeatable approach and placement.
-- Verify, do not assume: check pallet space, ball presence and placement, and halt on an unknown colour.
-- A program that is correct in simulation still depends on the sensor: colour thresholds, calibration and stable lighting must be checked in the real cell.
+- PTP is for travelling. LIN is for the parts where the path itself matters.
+- Check before you move. My program checks pallet space and ball presence at the start of every cycle.
+- Simulation proves the logic. It does not prove the sensor. I would now read a colour more than once and only accept a consistent result.
