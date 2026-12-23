@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KUKA Robotics | Bhawani Prasad Acharya</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="wordmark" href="../../index.html">Bhawani<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="../../index.html#projects">Projects</a><a href="https://www.linkedin.com/in/bhawani-prasad-acharya/" rel="noopener noreferrer">LinkedIn ↗</a></nav>
+  </header>
+  <main class="detail shell">
+    <a class="back-link" href="../../index.html#projects">← All projects</a>
+    <div class="detail-header">
+      <p class="eyebrow">Industrial automation · April - July 2025</p>
+      <h1>Robotics Project: KUKA Industrial Robot and Colour-Based Ball Sorting</h1>
+      <p class="tools">KUKA.Sim · KUKA Robot Language (KRL) · PTP / LIN motion · Digital I/O · Gripper control</p>
+    </div>
+    <div class="evidence-gallery">
+      <figure class="evidence-figure portrait"><a href="images/task3-simulation.jpg"><img src="images/task3-simulation.jpg" alt="Ball sorting workcell running in KUKA.Sim"></a><figcaption>KUKA.Sim workcell and programmed sorting sequence</figcaption></figure>
+      <figure class="evidence-figure portrait"><a href="images/task4-real-robot.jpg"><img src="images/task4-real-robot.jpg" alt="KUKA laboratory robot at the color sensing station"></a><figcaption>Physical KUKA robot at the colour sensor</figcaption></figure>
+    </div>
+    <div class="detail-grid">
+      <section class="detail-section full">
+        <h2>Overview</h2>
+        <p>Four tasks that build on each other: teaching the tool and base on the real robot, drawing in KUKA.Sim, colour-based ball sorting in simulation, and the same sorting program run on the real robot.</p>
+      </section>
+      <section class="detail-section">
+        <h2>Task 1: Teaching the tool and the base</h2>
+        <p>The tool was taught with the 4-point method (accuracy 2.36 mm) and the base was taught along the edges of the workpiece. The robot then followed the base outline with PTP travel, LIN along the straight edges and CIRC for the round section. After the base was moved, the same program worked again after re-teaching the base.</p>
+        <figure class="evidence-figure"><a href="images/task1-tool-teaching.jpg"><img src="images/task1-tool-teaching.jpg" alt="Teaching the tool with the 4-point method" loading="lazy"></a><figcaption>Teaching the tool</figcaption></figure>
+      </section>
+      <section class="detail-section">
+        <h2>Task 2: Drawing in KUKA.Sim</h2>
+        <p>In KUKA.Sim, the gripper held a drawing thorn and drew a rectangle and the House of Santa Claus (eight connected lines). Digital inputs selected the shape: red to start, green for the rectangle, blue for the house, with loops and conditional logic controlling the flow.</p>
+        <figure class="evidence-figure"><a href="images/task2-simulation-cell.jpg"><img src="images/task2-simulation-cell.jpg" alt="Drawing task in KUKA.Sim" loading="lazy"></a><figcaption>Drawing task in KUKA.Sim</figcaption></figure>
+      </section>
+      <section class="detail-section">
+        <h2>Task 3: Ball sorting in KUKA.Sim</h2>
+        <p>The KRL program checks pallet space and ball availability, picks a ball from the feeder, moves it to the color sensor and branches to the correct sorting location. A while loop repeats the sequence until no balls remain. Predefined tool, base and motion points are reused.</p>
+      </section>
+      <section class="detail-section">
+        <h2>Motion and simulation</h2>
+        <p>KUKA.Sim was used to verify the sorting sequence before transferring the program. The motion plan uses point-to-point movements for travel and linear movements where precise approaches and controlled placement are required.</p>
+      </section>
+      <section class="detail-section">
+        <h2>Digital input mapping</h2>
+        <div class="table-scroll"><table class="results-table"><thead><tr><th>Signal</th><th>Robot input</th></tr></thead><tbody><tr><td>Red ball</td><td>IN 9</td></tr><tr><td>Green ball</td><td>IN 10</td></tr><tr><td>Blue ball</td><td>IN 11</td></tr><tr><td>Ball available</td><td>IN 12</td></tr></tbody></table></div>
+        <p>Input configuration documented for the physical robot test in Task 4.</p>
+      </section>
+      <section class="detail-section">
+        <h2>Task 4: Ball sorting on the real robot</h2>
+        <p>The sorting cycle operated on the laboratory robot after the program was transferred to its controller. One blue ball was misclassified as red during testing. The report identifies sensor calibration and lighting conditions as areas for investigation and records a repeated test cycle after checking the inputs and gripper logic.</p>
+      </section>
+      <section class="detail-section">
+        <h2>KRL development evidence</h2>
+        <figure class="evidence-figure"><a href="images/fig-code-a.jpg"><img src="images/fig-code-a.jpg" alt="KRL sorting program code screenshot from Task 3" loading="lazy"></a><figcaption>Original code screenshot from the report</figcaption></figure>
+      </section>
+      <section class="detail-section">
+        <h2>Sorting test observation</h2>
+        <figure class="evidence-figure"><a href="images/task4-sorting-result.jpg"><img src="images/task4-sorting-result.jpg" alt="Physical ball sorting workcell during the observed sorting error" loading="lazy"></a><figcaption>Physical workcell during the documented sorting observation</figcaption></figure>
+      </section>
+      <section class="detail-section full">
+        <h2>Project files</h2>
+        <ul class="file-links">
+          <li><a href="docs/Robotics_Project_Bhawani_Prasad_Acharya.pdf">Robotics Project report (PDF) <span aria-hidden="true">↗</span></a></li>
+          <li><a href="images/fig-code-b.jpg">KRL program screenshot <span aria-hidden="true">↗</span></a></li>
+          <li><a href="README.md">Project material inventory <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/bhawaniacharya/bhawaniacharya.github.io/tree/main/projects/kuka-robotics">Browse project folder on GitHub <span aria-hidden="true">↗</span></a></li>
+        </ul>
+        <p style="margin-top: 12px">The KRL .src and .dat files and the KUKA.Sim project are not included here.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer shell"><span>Bhawani Prasad Acharya</span><a href="../../index.html#projects">All projects ↗</a></footer>
+</body>
+</html>
