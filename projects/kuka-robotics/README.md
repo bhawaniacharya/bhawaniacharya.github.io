@@ -4,8 +4,8 @@ Academic group laboratory work using KUKA.Sim and KUKA Robot Language (KRL). Bha
 
 ## Recovered materials
 
-- `docs/Robotics_Lab_Report.pdf` - original 28-page group lab report with program screenshots, simulations, robot test observations and the documented classification error.
-- `images/` - 13 original images extracted from Labs 3 and 4, including KRL screenshots, KUKA.Sim views and physical robot testing.
+- `docs/Robotics_Labs_3_and_4_Bhawani_Acharya.pdf` - 8-page extract of my authored Labs 3 and 4 from the group lab report with program screenshots, simulations, robot test observations and the documented classification error.
+- `images/` - 7 original images extracted from Labs 3 and 4, including KRL screenshots, KUKA.Sim views and physical robot testing.
 
 ## Remaining files to collect
 
