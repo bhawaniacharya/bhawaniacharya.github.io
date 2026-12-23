@@ -26,7 +26,7 @@ The KiCad schematic and PCB layout are done, but the board has not been manufact
 
 ## Project files
 
-- `docs/Temperature_Controlled_PWM_Fan_System.pdf` - the project report, 13 pages, written by me in first person. This replaces the original 45-page university report.
+- `docs/Temperature_Controlled_PWM_Fan_System.pdf` - the project report, 15 pages, written in a professional academic style. This replaces the original 45-page university report.
 - `firmware/main.py` - the complete MicroPython firmware I ran on the Pico (227 lines).
 - `hardware/kicad-draft/` - KiCad schematic and project. The PCB file in the repo is an empty shell; the layout image is in the report.
 - `images/breadboard-prototype.jpg` - the breadboard with the Pico, LEDs and LCD showing "Hochschule RWU / Project Work".
@@ -38,4 +38,4 @@ The KiCad schematic and PCB layout are done, but the board has not been manufact
 
 ## What I learned
 
-Check the logic in simulation before wiring anything. Check the physical setting (LCD contrast, sensor timing, common ground) before rewriting working code. And record what you actually measured, including the limits, instead of polishing the numbers.
+The control logic was checked in simulation before wiring. The physical setting (LCD contrast, sensor timing, common ground) was checked before rewriting working code. All results are recorded as measured, including their limits.
